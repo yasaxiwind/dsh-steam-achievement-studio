@@ -1,0 +1,3 @@
+Source: https://static.crates.io/crates/rustc-demangle/rustc-demangle-0.1.28.crate
+SHA-256: b74b56ffa8bb2830709a538c2cbcae9aa062db0d2a42563bfb09bdaae44020eb
+Matches Rust 1.100.1 tag Cargo.lock checksum; exe strings reference rustc-demangle-0.1.28.

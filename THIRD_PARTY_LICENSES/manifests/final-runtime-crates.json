@@ -1,0 +1,2836 @@
+{
+  "generated_by": "research/license-final/cargo/analyze_tree.py",
+  "method": "real cargo 1.95.0 tree --offline --locked --target x86_64-pc-windows-msvc --no-default-features --features cli -e normal,build; classification from cargo metadata edges (normal vs build/proc-macro)",
+  "confidence": "verified_actual_cargo_tree",
+  "count": 120,
+  "intersection_also_host_scope": [
+    {
+      "name": "cfg-if",
+      "version": "1.0.4"
+    },
+    {
+      "name": "serde",
+      "version": "1.0.228"
+    },
+    {
+      "name": "serde_core",
+      "version": "1.0.228"
+    }
+  ],
+  "crates": [
+    {
+      "name": "adler2",
+      "version": "2.0.1",
+      "license": "0BSD OR MIT OR Apache-2.0",
+      "license_files": [
+        "LICENSE-0BSD",
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "license_files_count": 3,
+      "license_file_root_in_license_prep": "licenses/crates/adler2-2.0.1",
+      "scope": "runtime",
+      "also_used_by_host_build": false,
+      "evidence_status": "计划路径全文已检出",
+      "planned_notice_path": "MIT",
+      "required_full_text_ids": "MIT",
+      "detected_full_text_ids_heuristic": "0BSD;Apache-2.0;MIT",
+      "archive_checksum": "320119579fcad9c21884f5c4861d16174d0e06250625266f50fe6898340abefa",
+      "license_files_in_crate_tarball": [
+        "LICENSE-0BSD",
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "confidence": "verified_actual_cargo_tree",
+      "status": "activated_runtime"
+    },
+    {
+      "name": "anstream",
+      "version": "1.0.0",
+      "license": "MIT OR Apache-2.0",
+      "license_files": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "license_files_count": 2,
+      "license_file_root_in_license_prep": "licenses/crates/anstream-1.0.0",
+      "scope": "runtime",
+      "also_used_by_host_build": false,
+      "evidence_status": "计划路径全文已检出",
+      "planned_notice_path": "MIT",
+      "required_full_text_ids": "MIT",
+      "detected_full_text_ids_heuristic": "Apache-2.0;MIT",
+      "archive_checksum": "824a212faf96e9acacdbd09febd34438f8f711fb84e09a8916013cd7815ca28d",
+      "license_files_in_crate_tarball": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "confidence": "verified_actual_cargo_tree",
+      "status": "activated_runtime"
+    },
+    {
+      "name": "anstyle",
+      "version": "1.0.14",
+      "license": "MIT OR Apache-2.0",
+      "license_files": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "license_files_count": 2,
+      "license_file_root_in_license_prep": "licenses/crates/anstyle-1.0.14",
+      "scope": "runtime",
+      "also_used_by_host_build": false,
+      "evidence_status": "计划路径全文已检出",
+      "planned_notice_path": "MIT",
+      "required_full_text_ids": "MIT",
+      "detected_full_text_ids_heuristic": "Apache-2.0;MIT",
+      "archive_checksum": "940b3a0ca603d1eade50a4846a2afffd5ef57a9feac2c0e2ec2e14f9ead76000",
+      "license_files_in_crate_tarball": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "confidence": "verified_actual_cargo_tree",
+      "status": "activated_runtime"
+    },
+    {
+      "name": "anstyle-parse",
+      "version": "1.0.0",
+      "license": "MIT OR Apache-2.0",
+      "license_files": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "license_files_count": 2,
+      "license_file_root_in_license_prep": "licenses/crates/anstyle-parse-1.0.0",
+      "scope": "runtime",
+      "also_used_by_host_build": false,
+      "evidence_status": "计划路径全文已检出",
+      "planned_notice_path": "MIT",
+      "required_full_text_ids": "MIT",
+      "detected_full_text_ids_heuristic": "Apache-2.0;MIT",
+      "archive_checksum": "52ce7f38b242319f7cabaa6813055467063ecdc9d355bbb4ce0c68908cd8130e",
+      "license_files_in_crate_tarball": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "confidence": "verified_actual_cargo_tree",
+      "status": "activated_runtime"
+    },
+    {
+      "name": "anstyle-query",
+      "version": "1.1.5",
+      "license": "MIT OR Apache-2.0",
+      "license_files": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "license_files_count": 2,
+      "license_file_root_in_license_prep": "licenses/crates/anstyle-query-1.1.5",
+      "scope": "runtime",
+      "also_used_by_host_build": false,
+      "evidence_status": "计划路径全文已检出",
+      "planned_notice_path": "MIT",
+      "required_full_text_ids": "MIT",
+      "detected_full_text_ids_heuristic": "Apache-2.0;MIT",
+      "archive_checksum": "40c48f72fd53cd289104fc64099abca73db4166ad86ea0b4341abe65af83dadc",
+      "license_files_in_crate_tarball": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "confidence": "verified_actual_cargo_tree",
+      "status": "activated_runtime"
+    },
+    {
+      "name": "anstyle-wincon",
+      "version": "3.0.11",
+      "license": "MIT OR Apache-2.0",
+      "license_files": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "license_files_count": 2,
+      "license_file_root_in_license_prep": "licenses/crates/anstyle-wincon-3.0.11",
+      "scope": "runtime",
+      "also_used_by_host_build": false,
+      "evidence_status": "计划路径全文已检出",
+      "planned_notice_path": "MIT",
+      "required_full_text_ids": "MIT",
+      "detected_full_text_ids_heuristic": "Apache-2.0;MIT",
+      "archive_checksum": "291e6a250ff86cd4a820112fb8898808a366d8f9f58ce16d1f538353ad55747d",
+      "license_files_in_crate_tarball": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "confidence": "verified_actual_cargo_tree",
+      "status": "activated_runtime"
+    },
+    {
+      "name": "async-compression",
+      "version": "0.4.51",
+      "license": "MIT OR Apache-2.0",
+      "license_files": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "license_files_count": 2,
+      "license_file_root_in_license_prep": "licenses/crates/async-compression-0.4.51",
+      "scope": "runtime",
+      "also_used_by_host_build": false,
+      "evidence_status": "计划路径全文已检出",
+      "planned_notice_path": "MIT",
+      "required_full_text_ids": "MIT",
+      "detected_full_text_ids_heuristic": "Apache-2.0;MIT",
+      "archive_checksum": "9d5755640120b24961f8231e05892e4a4f7e0d04e8aeca161508c9c397946970",
+      "license_files_in_crate_tarball": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "confidence": "verified_actual_cargo_tree",
+      "status": "activated_runtime"
+    },
+    {
+      "name": "atomic-waker",
+      "version": "1.1.2",
+      "license": "Apache-2.0 OR MIT",
+      "license_files": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT",
+        "LICENSE-THIRD-PARTY"
+      ],
+      "license_files_count": 3,
+      "license_file_root_in_license_prep": "licenses/crates/atomic-waker-1.1.2",
+      "scope": "runtime",
+      "also_used_by_host_build": false,
+      "evidence_status": "计划路径全文已检出",
+      "planned_notice_path": "MIT",
+      "required_full_text_ids": "MIT",
+      "detected_full_text_ids_heuristic": "Apache-2.0;MIT",
+      "archive_checksum": "1505bd5d3d116872e7271a6d4e16d81d0c8570876c8de68093a09ac269d8aac0",
+      "license_files_in_crate_tarball": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT",
+        "LICENSE-THIRD-PARTY"
+      ],
+      "confidence": "verified_actual_cargo_tree",
+      "status": "activated_runtime"
+    },
+    {
+      "name": "aws-lc-rs",
+      "version": "1.17.0",
+      "license": "ISC AND (Apache-2.0 OR ISC)",
+      "license_files": [
+        "LICENSE"
+      ],
+      "license_files_count": 1,
+      "license_file_root_in_license_prep": "licenses/crates/aws-lc-rs-1.17.0",
+      "scope": "runtime",
+      "also_used_by_host_build": false,
+      "evidence_status": "计划路径全文已检出",
+      "planned_notice_path": "ISC，并保留括号内 Apache-2.0 与 ISC 两套全文",
+      "required_full_text_ids": "ISC",
+      "detected_full_text_ids_heuristic": "Apache-2.0;ISC",
+      "archive_checksum": "5ec2f1fc3ec205783a5da9a7e6c1509cc69dedf09a1949e412c1e18469326d00",
+      "license_files_in_crate_tarball": [
+        "LICENSE"
+      ],
+      "confidence": "verified_actual_cargo_tree",
+      "status": "activated_runtime"
+    },
+    {
+      "name": "aws-lc-sys",
+      "version": "0.41.0",
+      "license": "ISC AND (Apache-2.0 OR ISC) AND Apache-2.0 AND MIT AND BSD-3-Clause AND (Apache-2.0 OR ISC OR MIT) AND (Apache-2.0 OR ISC OR MIT-0)",
+      "license_files": [
+        "LICENSE",
+        "aws-lc/LICENSE",
+        "aws-lc/third_party/fiat/LICENSE"
+      ],
+      "license_files_count": 3,
+      "license_file_root_in_license_prep": "licenses/crates/aws-lc-sys-0.41.0",
+      "scope": "runtime",
+      "also_used_by_host_build": false,
+      "evidence_status": "计划路径全文已检出",
+      "planned_notice_path": "按 AND 逐项保留：Apache-2.0、ISC、MIT、BSD-3-Clause、MIT-0 及内嵌组件通知",
+      "required_full_text_ids": "Apache-2.0;ISC;MIT;BSD-3-Clause;MIT-0",
+      "detected_full_text_ids_heuristic": "Apache-2.0;BSD-3-Clause;ISC;MIT;MIT-0",
+      "archive_checksum": "1a2f9779ce85b93ab6170dd940ad0169b5766ff848247aff13bb788b832fe3f4",
+      "license_files_in_crate_tarball": [
+        "LICENSE",
+        "aws-lc/LICENSE",
+        "aws-lc/third_party/fiat/LICENSE"
+      ],
+      "confidence": "verified_actual_cargo_tree",
+      "status": "activated_runtime"
+    },
+    {
+      "name": "base64",
+      "version": "0.22.1",
+      "license": "MIT OR Apache-2.0",
+      "license_files": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "license_files_count": 2,
+      "license_file_root_in_license_prep": "licenses/crates/base64-0.22.1",
+      "scope": "runtime",
+      "also_used_by_host_build": false,
+      "evidence_status": "计划路径全文已检出",
+      "planned_notice_path": "MIT",
+      "required_full_text_ids": "MIT",
+      "detected_full_text_ids_heuristic": "Apache-2.0;MIT",
+      "archive_checksum": "72b3254f16251a8381aa12e40e3c4d2f0199f8c6508fbecb9d91f575e0fbb8c6",
+      "license_files_in_crate_tarball": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "confidence": "verified_actual_cargo_tree",
+      "status": "activated_runtime"
+    },
+    {
+      "name": "bitflags",
+      "version": "2.11.1",
+      "license": "MIT OR Apache-2.0",
+      "license_files": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "license_files_count": 2,
+      "license_file_root_in_license_prep": "licenses/crates/bitflags-2.11.1",
+      "scope": "runtime",
+      "also_used_by_host_build": false,
+      "evidence_status": "计划路径全文已检出",
+      "planned_notice_path": "MIT",
+      "required_full_text_ids": "MIT",
+      "detected_full_text_ids_heuristic": "Apache-2.0;MIT",
+      "archive_checksum": "c4512299f36f043ab09a583e57bceb5a5aab7a73db1805848e8fef3c9e8c78b3",
+      "license_files_in_crate_tarball": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "confidence": "verified_actual_cargo_tree",
+      "status": "activated_runtime"
+    },
+    {
+      "name": "bytes",
+      "version": "1.11.1",
+      "license": "MIT",
+      "license_files": [
+        "LICENSE"
+      ],
+      "license_files_count": 1,
+      "license_file_root_in_license_prep": "licenses/crates/bytes-1.11.1",
+      "scope": "runtime",
+      "also_used_by_host_build": false,
+      "evidence_status": "计划路径全文已检出",
+      "planned_notice_path": "MIT",
+      "required_full_text_ids": "MIT",
+      "detected_full_text_ids_heuristic": "MIT",
+      "archive_checksum": "1e748733b7cbc798e1434b6ac524f0c1ff2ab456fe201501e6497c8417a4fc33",
+      "license_files_in_crate_tarball": [
+        "LICENSE"
+      ],
+      "confidence": "verified_actual_cargo_tree",
+      "status": "activated_runtime"
+    },
+    {
+      "name": "cfg-if",
+      "version": "1.0.4",
+      "license": "MIT OR Apache-2.0",
+      "license_files": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "license_files_count": 2,
+      "license_file_root_in_license_prep": "licenses/crates/cfg-if-1.0.4",
+      "scope": "runtime",
+      "also_used_by_host_build": true,
+      "evidence_status": "计划路径全文已检出",
+      "planned_notice_path": "MIT",
+      "required_full_text_ids": "MIT",
+      "detected_full_text_ids_heuristic": "Apache-2.0;MIT",
+      "archive_checksum": "9330f8b2ff13f34540b44e946ef35111825727b38d33286ef986142615121801",
+      "license_files_in_crate_tarball": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "confidence": "verified_actual_cargo_tree",
+      "status": "activated_runtime"
+    },
+    {
+      "name": "clap",
+      "version": "4.6.1",
+      "license": "MIT OR Apache-2.0",
+      "license_files": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "license_files_count": 2,
+      "license_file_root_in_license_prep": "licenses/crates/clap-4.6.1",
+      "scope": "runtime",
+      "also_used_by_host_build": false,
+      "evidence_status": "计划路径全文已检出",
+      "planned_notice_path": "MIT",
+      "required_full_text_ids": "MIT",
+      "detected_full_text_ids_heuristic": "Apache-2.0;MIT",
+      "archive_checksum": "1ddb117e43bbf7dacf0a4190fef4d345b9bad68dfc649cb349e7d17d28428e51",
+      "license_files_in_crate_tarball": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "confidence": "verified_actual_cargo_tree",
+      "status": "activated_runtime"
+    },
+    {
+      "name": "clap_builder",
+      "version": "4.6.0",
+      "license": "MIT OR Apache-2.0",
+      "license_files": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "license_files_count": 2,
+      "license_file_root_in_license_prep": "licenses/crates/clap_builder-4.6.0",
+      "scope": "runtime",
+      "also_used_by_host_build": false,
+      "evidence_status": "计划路径全文已检出",
+      "planned_notice_path": "MIT",
+      "required_full_text_ids": "MIT",
+      "detected_full_text_ids_heuristic": "Apache-2.0;MIT",
+      "archive_checksum": "714a53001bf66416adb0e2ef5ac857140e7dc3a0c48fb28b2f10762fc4b5069f",
+      "license_files_in_crate_tarball": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "confidence": "verified_actual_cargo_tree",
+      "status": "activated_runtime"
+    },
+    {
+      "name": "clap_lex",
+      "version": "1.1.0",
+      "license": "MIT OR Apache-2.0",
+      "license_files": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "license_files_count": 2,
+      "license_file_root_in_license_prep": "licenses/crates/clap_lex-1.1.0",
+      "scope": "runtime",
+      "also_used_by_host_build": false,
+      "evidence_status": "计划路径全文已检出",
+      "planned_notice_path": "MIT",
+      "required_full_text_ids": "MIT",
+      "detected_full_text_ids_heuristic": "Apache-2.0;MIT",
+      "archive_checksum": "c8d4a3bb8b1e0c1050499d1815f5ab16d04f0959b233085fb31653fbfc9d98f9",
+      "license_files_in_crate_tarball": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "confidence": "verified_actual_cargo_tree",
+      "status": "activated_runtime"
+    },
+    {
+      "name": "colorchoice",
+      "version": "1.0.5",
+      "license": "MIT OR Apache-2.0",
+      "license_files": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "license_files_count": 2,
+      "license_file_root_in_license_prep": "licenses/crates/colorchoice-1.0.5",
+      "scope": "runtime",
+      "also_used_by_host_build": false,
+      "evidence_status": "计划路径全文已检出",
+      "planned_notice_path": "MIT",
+      "required_full_text_ids": "MIT",
+      "detected_full_text_ids_heuristic": "Apache-2.0;MIT",
+      "archive_checksum": "1d07550c9036bf2ae0c684c4297d503f838287c83c53686d05370d0e139ae570",
+      "license_files_in_crate_tarball": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "confidence": "verified_actual_cargo_tree",
+      "status": "activated_runtime"
+    },
+    {
+      "name": "compression-codecs",
+      "version": "0.4.46",
+      "license": "MIT OR Apache-2.0",
+      "license_files": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "license_files_count": 2,
+      "license_file_root_in_license_prep": "licenses/crates/compression-codecs-0.4.46",
+      "scope": "runtime",
+      "also_used_by_host_build": false,
+      "evidence_status": "计划路径全文已检出",
+      "planned_notice_path": "MIT",
+      "required_full_text_ids": "MIT",
+      "detected_full_text_ids_heuristic": "Apache-2.0;MIT",
+      "archive_checksum": "cae36683101b2899f48bd31f8db9839437356188e3b1ff23096e73dab09ba8fe",
+      "license_files_in_crate_tarball": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "confidence": "verified_actual_cargo_tree",
+      "status": "activated_runtime"
+    },
+    {
+      "name": "compression-core",
+      "version": "0.4.34",
+      "license": "MIT OR Apache-2.0",
+      "license_files": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "license_files_count": 2,
+      "license_file_root_in_license_prep": "licenses/crates/compression-core-0.4.34",
+      "scope": "runtime",
+      "also_used_by_host_build": false,
+      "evidence_status": "计划路径全文已检出",
+      "planned_notice_path": "MIT",
+      "required_full_text_ids": "MIT",
+      "detected_full_text_ids_heuristic": "Apache-2.0;MIT",
+      "archive_checksum": "2ebdda89edc534bf8d5dd2857562633b6495557e5846552ade994b99ed13c36a",
+      "license_files_in_crate_tarball": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "confidence": "verified_actual_cargo_tree",
+      "status": "activated_runtime"
+    },
+    {
+      "name": "crc32fast",
+      "version": "1.5.0",
+      "license": "MIT OR Apache-2.0",
+      "license_files": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "license_files_count": 2,
+      "license_file_root_in_license_prep": "licenses/crates/crc32fast-1.5.0",
+      "scope": "runtime",
+      "also_used_by_host_build": false,
+      "evidence_status": "计划路径全文已检出",
+      "planned_notice_path": "MIT",
+      "required_full_text_ids": "MIT",
+      "detected_full_text_ids_heuristic": "Apache-2.0;MIT",
+      "archive_checksum": "9481c1c90cbf2ac953f07c8d4a58aa3945c425b7185c9154d67a65e4230da511",
+      "license_files_in_crate_tarball": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "confidence": "verified_actual_cargo_tree",
+      "status": "activated_runtime"
+    },
+    {
+      "name": "encoding_rs",
+      "version": "0.8.35",
+      "license": "(Apache-2.0 OR MIT) AND BSD-3-Clause",
+      "license_files": [
+        "COPYRIGHT",
+        "LICENSE-APACHE",
+        "LICENSE-MIT",
+        "LICENSE-WHATWG"
+      ],
+      "license_files_count": 4,
+      "license_file_root_in_license_prep": "licenses/crates/encoding_rs-0.8.35",
+      "scope": "runtime",
+      "also_used_by_host_build": false,
+      "evidence_status": "计划路径全文已检出",
+      "planned_notice_path": "MIT AND BSD-3-Clause（前者二选一）",
+      "required_full_text_ids": "MIT;BSD-3-Clause",
+      "detected_full_text_ids_heuristic": "Apache-2.0;BSD-3-Clause;MIT",
+      "archive_checksum": "75030f3c4f45dafd7586dd6780965a8c7e8e285a5ecb86713e63a79c5b2766f3",
+      "license_files_in_crate_tarball": [
+        "COPYRIGHT",
+        "LICENSE-APACHE",
+        "LICENSE-MIT",
+        "LICENSE-WHATWG"
+      ],
+      "confidence": "verified_actual_cargo_tree",
+      "status": "activated_runtime"
+    },
+    {
+      "name": "equivalent",
+      "version": "1.0.2",
+      "license": "Apache-2.0 OR MIT",
+      "license_files": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "license_files_count": 2,
+      "license_file_root_in_license_prep": "licenses/crates/equivalent-1.0.2",
+      "scope": "runtime",
+      "also_used_by_host_build": false,
+      "evidence_status": "计划路径全文已检出",
+      "planned_notice_path": "MIT",
+      "required_full_text_ids": "MIT",
+      "detected_full_text_ids_heuristic": "Apache-2.0;MIT",
+      "archive_checksum": "877a4ace8713b0bcf2a4e7eec82529c029f1d0619886d18145fea96c3ffe5c0f",
+      "license_files_in_crate_tarball": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "confidence": "verified_actual_cargo_tree",
+      "status": "activated_runtime"
+    },
+    {
+      "name": "flate2",
+      "version": "1.1.8",
+      "license": "MIT OR Apache-2.0",
+      "license_files": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "license_files_count": 2,
+      "license_file_root_in_license_prep": "licenses/crates/flate2-1.1.8",
+      "scope": "runtime",
+      "also_used_by_host_build": false,
+      "evidence_status": "计划路径全文已检出",
+      "planned_notice_path": "MIT",
+      "required_full_text_ids": "MIT",
+      "detected_full_text_ids_heuristic": "Apache-2.0;MIT",
+      "archive_checksum": "b375d6465b98090a5f25b1c7703f3859783755aa9a80433b36e0379a3ec2f369",
+      "license_files_in_crate_tarball": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "confidence": "verified_actual_cargo_tree",
+      "status": "activated_runtime"
+    },
+    {
+      "name": "fnv",
+      "version": "1.0.7",
+      "license": "Apache-2.0 / MIT",
+      "license_files": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "license_files_count": 2,
+      "license_file_root_in_license_prep": "licenses/crates/fnv-1.0.7",
+      "scope": "runtime",
+      "also_used_by_host_build": false,
+      "evidence_status": "计划路径全文已检出",
+      "planned_notice_path": "MIT",
+      "required_full_text_ids": "MIT",
+      "detected_full_text_ids_heuristic": "Apache-2.0;MIT",
+      "archive_checksum": "3f9eec918d3f24069decb9af1554cad7c880e2da24a9afd88aca000531ab82c1",
+      "license_files_in_crate_tarball": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "confidence": "verified_actual_cargo_tree",
+      "status": "activated_runtime"
+    },
+    {
+      "name": "form_urlencoded",
+      "version": "1.2.2",
+      "license": "MIT OR Apache-2.0",
+      "license_files": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "license_files_count": 2,
+      "license_file_root_in_license_prep": "licenses/crates/form_urlencoded-1.2.2",
+      "scope": "runtime",
+      "also_used_by_host_build": false,
+      "evidence_status": "计划路径全文已检出",
+      "planned_notice_path": "MIT",
+      "required_full_text_ids": "MIT",
+      "detected_full_text_ids_heuristic": "Apache-2.0;MIT",
+      "archive_checksum": "cb4cb245038516f5f85277875cdaa4f7d2c9a0fa0468de06ed190163b1581fcf",
+      "license_files_in_crate_tarball": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "confidence": "verified_actual_cargo_tree",
+      "status": "activated_runtime"
+    },
+    {
+      "name": "futures-channel",
+      "version": "0.3.32",
+      "license": "MIT OR Apache-2.0",
+      "license_files": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "license_files_count": 2,
+      "license_file_root_in_license_prep": "licenses/crates/futures-channel-0.3.32",
+      "scope": "runtime",
+      "also_used_by_host_build": false,
+      "evidence_status": "计划路径全文已检出",
+      "planned_notice_path": "MIT",
+      "required_full_text_ids": "MIT",
+      "detected_full_text_ids_heuristic": "Apache-2.0;MIT",
+      "archive_checksum": "07bbe89c50d7a535e539b8c17bc0b49bdb77747034daa8087407d655f3f7cc1d",
+      "license_files_in_crate_tarball": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "confidence": "verified_actual_cargo_tree",
+      "status": "activated_runtime"
+    },
+    {
+      "name": "futures-core",
+      "version": "0.3.32",
+      "license": "MIT OR Apache-2.0",
+      "license_files": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "license_files_count": 2,
+      "license_file_root_in_license_prep": "licenses/crates/futures-core-0.3.32",
+      "scope": "runtime",
+      "also_used_by_host_build": false,
+      "evidence_status": "计划路径全文已检出",
+      "planned_notice_path": "MIT",
+      "required_full_text_ids": "MIT",
+      "detected_full_text_ids_heuristic": "Apache-2.0;MIT",
+      "archive_checksum": "7e3450815272ef58cec6d564423f6e755e25379b217b0bc688e295ba24df6b1d",
+      "license_files_in_crate_tarball": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "confidence": "verified_actual_cargo_tree",
+      "status": "activated_runtime"
+    },
+    {
+      "name": "futures-io",
+      "version": "0.3.32",
+      "license": "MIT OR Apache-2.0",
+      "license_files": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "license_files_count": 2,
+      "license_file_root_in_license_prep": "licenses/crates/futures-io-0.3.32",
+      "scope": "runtime",
+      "also_used_by_host_build": false,
+      "evidence_status": "计划路径全文已检出",
+      "planned_notice_path": "MIT",
+      "required_full_text_ids": "MIT",
+      "detected_full_text_ids_heuristic": "Apache-2.0;MIT",
+      "archive_checksum": "cecba35d7ad927e23624b22ad55235f2239cfa44fd10428eecbeba6d6a717718",
+      "license_files_in_crate_tarball": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "confidence": "verified_actual_cargo_tree",
+      "status": "activated_runtime"
+    },
+    {
+      "name": "futures-sink",
+      "version": "0.3.32",
+      "license": "MIT OR Apache-2.0",
+      "license_files": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "license_files_count": 2,
+      "license_file_root_in_license_prep": "licenses/crates/futures-sink-0.3.32",
+      "scope": "runtime",
+      "also_used_by_host_build": false,
+      "evidence_status": "计划路径全文已检出",
+      "planned_notice_path": "MIT",
+      "required_full_text_ids": "MIT",
+      "detected_full_text_ids_heuristic": "Apache-2.0;MIT",
+      "archive_checksum": "c39754e157331b013978ec91992bde1ac089843443c49cbc7f46150b0fad0893",
+      "license_files_in_crate_tarball": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "confidence": "verified_actual_cargo_tree",
+      "status": "activated_runtime"
+    },
+    {
+      "name": "futures-task",
+      "version": "0.3.32",
+      "license": "MIT OR Apache-2.0",
+      "license_files": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "license_files_count": 2,
+      "license_file_root_in_license_prep": "licenses/crates/futures-task-0.3.32",
+      "scope": "runtime",
+      "also_used_by_host_build": false,
+      "evidence_status": "计划路径全文已检出",
+      "planned_notice_path": "MIT",
+      "required_full_text_ids": "MIT",
+      "detected_full_text_ids_heuristic": "Apache-2.0;MIT",
+      "archive_checksum": "037711b3d59c33004d3856fbdc83b99d4ff37a24768fa1be9ce3538a1cde4393",
+      "license_files_in_crate_tarball": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "confidence": "verified_actual_cargo_tree",
+      "status": "activated_runtime"
+    },
+    {
+      "name": "futures-util",
+      "version": "0.3.32",
+      "license": "MIT OR Apache-2.0",
+      "license_files": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "license_files_count": 2,
+      "license_file_root_in_license_prep": "licenses/crates/futures-util-0.3.32",
+      "scope": "runtime",
+      "also_used_by_host_build": false,
+      "evidence_status": "计划路径全文已检出",
+      "planned_notice_path": "MIT",
+      "required_full_text_ids": "MIT",
+      "detected_full_text_ids_heuristic": "Apache-2.0;MIT",
+      "archive_checksum": "389ca41296e6190b48053de0321d02a77f32f8a5d2461dd38762c0593805c6d6",
+      "license_files_in_crate_tarball": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "confidence": "verified_actual_cargo_tree",
+      "status": "activated_runtime"
+    },
+    {
+      "name": "h2",
+      "version": "0.4.14",
+      "license": "MIT",
+      "license_files": [
+        "LICENSE"
+      ],
+      "license_files_count": 1,
+      "license_file_root_in_license_prep": "licenses/crates/h2-0.4.14",
+      "scope": "runtime",
+      "also_used_by_host_build": false,
+      "evidence_status": "计划路径全文已检出",
+      "planned_notice_path": "MIT",
+      "required_full_text_ids": "MIT",
+      "detected_full_text_ids_heuristic": "MIT",
+      "archive_checksum": "171fefbc92fe4a4de27e0698d6a5b392d6a0e333506bc49133760b3bcf948733",
+      "license_files_in_crate_tarball": [
+        "LICENSE"
+      ],
+      "confidence": "verified_actual_cargo_tree",
+      "status": "activated_runtime"
+    },
+    {
+      "name": "hashbrown",
+      "version": "0.17.1",
+      "license": "MIT OR Apache-2.0",
+      "license_files": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "license_files_count": 2,
+      "license_file_root_in_license_prep": "licenses/crates/hashbrown-0.17.1",
+      "scope": "runtime",
+      "also_used_by_host_build": false,
+      "evidence_status": "计划路径全文已检出",
+      "planned_notice_path": "MIT",
+      "required_full_text_ids": "MIT",
+      "detected_full_text_ids_heuristic": "Apache-2.0;MIT",
+      "archive_checksum": "ed5909b6e89a2db4456e54cd5f673791d7eca6732202bbf2a9cc504fe2f9b84a",
+      "license_files_in_crate_tarball": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "confidence": "verified_actual_cargo_tree",
+      "status": "activated_runtime"
+    },
+    {
+      "name": "http",
+      "version": "1.4.0",
+      "license": "MIT OR Apache-2.0",
+      "license_files": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "license_files_count": 2,
+      "license_file_root_in_license_prep": "licenses/crates/http-1.4.0",
+      "scope": "runtime",
+      "also_used_by_host_build": false,
+      "evidence_status": "计划路径全文已检出",
+      "planned_notice_path": "MIT",
+      "required_full_text_ids": "MIT",
+      "detected_full_text_ids_heuristic": "Apache-2.0;MIT",
+      "archive_checksum": "e3ba2a386d7f85a81f119ad7498ebe444d2e22c2af0b86b069416ace48b3311a",
+      "license_files_in_crate_tarball": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "confidence": "verified_actual_cargo_tree",
+      "status": "activated_runtime"
+    },
+    {
+      "name": "http-body",
+      "version": "1.0.1",
+      "license": "MIT",
+      "license_files": [
+        "LICENSE"
+      ],
+      "license_files_count": 1,
+      "license_file_root_in_license_prep": "licenses/crates/http-body-1.0.1",
+      "scope": "runtime",
+      "also_used_by_host_build": false,
+      "evidence_status": "计划路径全文已检出",
+      "planned_notice_path": "MIT",
+      "required_full_text_ids": "MIT",
+      "detected_full_text_ids_heuristic": "MIT",
+      "archive_checksum": "1efedce1fb8e6913f23e0c92de8e62cd5b772a67e7b3946df930a62566c93184",
+      "license_files_in_crate_tarball": [
+        "LICENSE"
+      ],
+      "confidence": "verified_actual_cargo_tree",
+      "status": "activated_runtime"
+    },
+    {
+      "name": "http-body-util",
+      "version": "0.1.3",
+      "license": "MIT",
+      "license_files": [
+        "LICENSE"
+      ],
+      "license_files_count": 1,
+      "license_file_root_in_license_prep": "licenses/crates/http-body-util-0.1.3",
+      "scope": "runtime",
+      "also_used_by_host_build": false,
+      "evidence_status": "计划路径全文已检出",
+      "planned_notice_path": "MIT",
+      "required_full_text_ids": "MIT",
+      "detected_full_text_ids_heuristic": "MIT",
+      "archive_checksum": "b021d93e26becf5dc7e1b75b1bed1fd93124b374ceb73f43d4d4eafec896a64a",
+      "license_files_in_crate_tarball": [
+        "LICENSE"
+      ],
+      "confidence": "verified_actual_cargo_tree",
+      "status": "activated_runtime"
+    },
+    {
+      "name": "httparse",
+      "version": "1.10.1",
+      "license": "MIT OR Apache-2.0",
+      "license_files": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "license_files_count": 2,
+      "license_file_root_in_license_prep": "licenses/crates/httparse-1.10.1",
+      "scope": "runtime",
+      "also_used_by_host_build": false,
+      "evidence_status": "计划路径全文已检出",
+      "planned_notice_path": "MIT",
+      "required_full_text_ids": "MIT",
+      "detected_full_text_ids_heuristic": "Apache-2.0;MIT",
+      "archive_checksum": "6dbf3de79e51f3d586ab4cb9d5c3e2c14aa28ed23d180cf89b4df0454a69cc87",
+      "license_files_in_crate_tarball": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "confidence": "verified_actual_cargo_tree",
+      "status": "activated_runtime"
+    },
+    {
+      "name": "hyper",
+      "version": "1.9.0",
+      "license": "MIT",
+      "license_files": [
+        "LICENSE"
+      ],
+      "license_files_count": 1,
+      "license_file_root_in_license_prep": "licenses/crates/hyper-1.9.0",
+      "scope": "runtime",
+      "also_used_by_host_build": false,
+      "evidence_status": "计划路径全文已检出",
+      "planned_notice_path": "MIT",
+      "required_full_text_ids": "MIT",
+      "detected_full_text_ids_heuristic": "MIT",
+      "archive_checksum": "6299f016b246a94207e63da54dbe807655bf9e00044f73ded42c3ac5305fbcca",
+      "license_files_in_crate_tarball": [
+        "LICENSE"
+      ],
+      "confidence": "verified_actual_cargo_tree",
+      "status": "activated_runtime"
+    },
+    {
+      "name": "hyper-rustls",
+      "version": "0.27.9",
+      "license": "Apache-2.0 OR ISC OR MIT",
+      "license_files": [
+        "LICENSE-APACHE",
+        "LICENSE-ISC",
+        "LICENSE-MIT"
+      ],
+      "license_files_count": 3,
+      "license_file_root_in_license_prep": "licenses/crates/hyper-rustls-0.27.9",
+      "scope": "runtime",
+      "also_used_by_host_build": false,
+      "evidence_status": "计划路径全文已检出",
+      "planned_notice_path": "MIT",
+      "required_full_text_ids": "MIT",
+      "detected_full_text_ids_heuristic": "Apache-2.0;ISC;MIT",
+      "archive_checksum": "33ca68d021ef39cf6463ab54c1d0f5daf03377b70561305bb89a8f83aab66e0f",
+      "license_files_in_crate_tarball": [
+        "LICENSE-APACHE",
+        "LICENSE-ISC",
+        "LICENSE-MIT"
+      ],
+      "confidence": "verified_actual_cargo_tree",
+      "status": "activated_runtime"
+    },
+    {
+      "name": "hyper-util",
+      "version": "0.1.20",
+      "license": "MIT",
+      "license_files": [
+        "LICENSE"
+      ],
+      "license_files_count": 1,
+      "license_file_root_in_license_prep": "licenses/crates/hyper-util-0.1.20",
+      "scope": "runtime",
+      "also_used_by_host_build": false,
+      "evidence_status": "计划路径全文已检出",
+      "planned_notice_path": "MIT",
+      "required_full_text_ids": "MIT",
+      "detected_full_text_ids_heuristic": "MIT",
+      "archive_checksum": "96547c2556ec9d12fb1578c4eaf448b04993e7fb79cbaad930a656880a6bdfa0",
+      "license_files_in_crate_tarball": [
+        "LICENSE"
+      ],
+      "confidence": "verified_actual_cargo_tree",
+      "status": "activated_runtime"
+    },
+    {
+      "name": "icu_collections",
+      "version": "2.2.0",
+      "license": "Unicode-3.0",
+      "license_files": [
+        "LICENSE"
+      ],
+      "license_files_count": 1,
+      "license_file_root_in_license_prep": "licenses/crates/icu_collections-2.2.0",
+      "scope": "runtime",
+      "also_used_by_host_build": false,
+      "evidence_status": "计划路径全文已检出",
+      "planned_notice_path": "Unicode-3.0",
+      "required_full_text_ids": "Unicode-3.0",
+      "detected_full_text_ids_heuristic": "Unicode-3.0",
+      "archive_checksum": "2984d1cd16c883d7935b9e07e44071dca8d917fd52ecc02c04d5fa0b5a3f191c",
+      "license_files_in_crate_tarball": [
+        "LICENSE"
+      ],
+      "confidence": "verified_actual_cargo_tree",
+      "status": "activated_runtime"
+    },
+    {
+      "name": "icu_locale_core",
+      "version": "2.2.0",
+      "license": "Unicode-3.0",
+      "license_files": [
+        "LICENSE"
+      ],
+      "license_files_count": 1,
+      "license_file_root_in_license_prep": "licenses/crates/icu_locale_core-2.2.0",
+      "scope": "runtime",
+      "also_used_by_host_build": false,
+      "evidence_status": "计划路径全文已检出",
+      "planned_notice_path": "Unicode-3.0",
+      "required_full_text_ids": "Unicode-3.0",
+      "detected_full_text_ids_heuristic": "Unicode-3.0",
+      "archive_checksum": "92219b62b3e2b4d88ac5119f8904c10f8f61bf7e95b640d25ba3075e6cac2c29",
+      "license_files_in_crate_tarball": [
+        "LICENSE"
+      ],
+      "confidence": "verified_actual_cargo_tree",
+      "status": "activated_runtime"
+    },
+    {
+      "name": "icu_normalizer",
+      "version": "2.2.0",
+      "license": "Unicode-3.0",
+      "license_files": [
+        "LICENSE"
+      ],
+      "license_files_count": 1,
+      "license_file_root_in_license_prep": "licenses/crates/icu_normalizer-2.2.0",
+      "scope": "runtime",
+      "also_used_by_host_build": false,
+      "evidence_status": "计划路径全文已检出",
+      "planned_notice_path": "Unicode-3.0",
+      "required_full_text_ids": "Unicode-3.0",
+      "detected_full_text_ids_heuristic": "Unicode-3.0",
+      "archive_checksum": "c56e5ee99d6e3d33bd91c5d85458b6005a22140021cc324cea84dd0e72cff3b4",
+      "license_files_in_crate_tarball": [
+        "LICENSE"
+      ],
+      "confidence": "verified_actual_cargo_tree",
+      "status": "activated_runtime"
+    },
+    {
+      "name": "icu_normalizer_data",
+      "version": "2.2.0",
+      "license": "Unicode-3.0",
+      "license_files": [
+        "LICENSE"
+      ],
+      "license_files_count": 1,
+      "license_file_root_in_license_prep": "licenses/crates/icu_normalizer_data-2.2.0",
+      "scope": "runtime",
+      "also_used_by_host_build": false,
+      "evidence_status": "计划路径全文已检出",
+      "planned_notice_path": "Unicode-3.0",
+      "required_full_text_ids": "Unicode-3.0",
+      "detected_full_text_ids_heuristic": "Unicode-3.0",
+      "archive_checksum": "da3be0ae77ea334f4da67c12f149704f19f81d1adf7c51cf482943e84a2bad38",
+      "license_files_in_crate_tarball": [
+        "LICENSE"
+      ],
+      "confidence": "verified_actual_cargo_tree",
+      "status": "activated_runtime"
+    },
+    {
+      "name": "icu_properties",
+      "version": "2.2.0",
+      "license": "Unicode-3.0",
+      "license_files": [
+        "LICENSE"
+      ],
+      "license_files_count": 1,
+      "license_file_root_in_license_prep": "licenses/crates/icu_properties-2.2.0",
+      "scope": "runtime",
+      "also_used_by_host_build": false,
+      "evidence_status": "计划路径全文已检出",
+      "planned_notice_path": "Unicode-3.0",
+      "required_full_text_ids": "Unicode-3.0",
+      "detected_full_text_ids_heuristic": "Unicode-3.0",
+      "archive_checksum": "bee3b67d0ea5c2cca5003417989af8996f8604e34fb9ddf96208a033901e70de",
+      "license_files_in_crate_tarball": [
+        "LICENSE"
+      ],
+      "confidence": "verified_actual_cargo_tree",
+      "status": "activated_runtime"
+    },
+    {
+      "name": "icu_properties_data",
+      "version": "2.2.0",
+      "license": "Unicode-3.0",
+      "license_files": [
+        "LICENSE"
+      ],
+      "license_files_count": 1,
+      "license_file_root_in_license_prep": "licenses/crates/icu_properties_data-2.2.0",
+      "scope": "runtime",
+      "also_used_by_host_build": false,
+      "evidence_status": "计划路径全文已检出",
+      "planned_notice_path": "Unicode-3.0",
+      "required_full_text_ids": "Unicode-3.0",
+      "detected_full_text_ids_heuristic": "Unicode-3.0",
+      "archive_checksum": "8e2bbb201e0c04f7b4b3e14382af113e17ba4f63e2c9d2ee626b720cbce54a14",
+      "license_files_in_crate_tarball": [
+        "LICENSE"
+      ],
+      "confidence": "verified_actual_cargo_tree",
+      "status": "activated_runtime"
+    },
+    {
+      "name": "icu_provider",
+      "version": "2.2.0",
+      "license": "Unicode-3.0",
+      "license_files": [
+        "LICENSE"
+      ],
+      "license_files_count": 1,
+      "license_file_root_in_license_prep": "licenses/crates/icu_provider-2.2.0",
+      "scope": "runtime",
+      "also_used_by_host_build": false,
+      "evidence_status": "计划路径全文已检出",
+      "planned_notice_path": "Unicode-3.0",
+      "required_full_text_ids": "Unicode-3.0",
+      "detected_full_text_ids_heuristic": "Unicode-3.0",
+      "archive_checksum": "139c4cf31c8b5f33d7e199446eff9c1e02decfc2f0eec2c8d71f65befa45b421",
+      "license_files_in_crate_tarball": [
+        "LICENSE"
+      ],
+      "confidence": "verified_actual_cargo_tree",
+      "status": "activated_runtime"
+    },
+    {
+      "name": "idna",
+      "version": "1.1.0",
+      "license": "MIT OR Apache-2.0",
+      "license_files": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "license_files_count": 2,
+      "license_file_root_in_license_prep": "licenses/crates/idna-1.1.0",
+      "scope": "runtime",
+      "also_used_by_host_build": false,
+      "evidence_status": "计划路径全文已检出",
+      "planned_notice_path": "MIT",
+      "required_full_text_ids": "MIT",
+      "detected_full_text_ids_heuristic": "Apache-2.0;MIT",
+      "archive_checksum": "3b0875f23caa03898994f6ddc501886a45c7d3d62d04d2d90788d47be1b1e4de",
+      "license_files_in_crate_tarball": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "confidence": "verified_actual_cargo_tree",
+      "status": "activated_runtime"
+    },
+    {
+      "name": "idna_adapter",
+      "version": "1.2.2",
+      "license": "Apache-2.0 OR MIT",
+      "license_files": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "license_files_count": 2,
+      "license_file_root_in_license_prep": "licenses/crates/idna_adapter-1.2.2",
+      "scope": "runtime",
+      "also_used_by_host_build": false,
+      "evidence_status": "计划路径全文已检出",
+      "planned_notice_path": "MIT",
+      "required_full_text_ids": "MIT",
+      "detected_full_text_ids_heuristic": "Apache-2.0;MIT",
+      "archive_checksum": "cb68373c0d6620ef8105e855e7745e18b0d00d3bdb07fb532e434244cdb9a714",
+      "license_files_in_crate_tarball": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "confidence": "verified_actual_cargo_tree",
+      "status": "activated_runtime"
+    },
+    {
+      "name": "indexmap",
+      "version": "2.14.0",
+      "license": "Apache-2.0 OR MIT",
+      "license_files": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "license_files_count": 2,
+      "license_file_root_in_license_prep": "licenses/crates/indexmap-2.14.0",
+      "scope": "runtime",
+      "also_used_by_host_build": false,
+      "evidence_status": "计划路径全文已检出",
+      "planned_notice_path": "MIT",
+      "required_full_text_ids": "MIT",
+      "detected_full_text_ids_heuristic": "Apache-2.0;MIT",
+      "archive_checksum": "d466e9454f08e4a911e14806c24e16fba1b4c121d1ea474396f396069cf949d9",
+      "license_files_in_crate_tarball": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "confidence": "verified_actual_cargo_tree",
+      "status": "activated_runtime"
+    },
+    {
+      "name": "interprocess",
+      "version": "2.4.2",
+      "license": "0BSD OR Apache-2.0",
+      "license_files": [
+        "LICENSE-0BSD.txt",
+        "LICENSE-APACHE.txt"
+      ],
+      "license_files_count": 2,
+      "license_file_root_in_license_prep": "licenses/crates/interprocess-2.4.2",
+      "scope": "runtime",
+      "also_used_by_host_build": false,
+      "evidence_status": "计划路径全文已检出",
+      "planned_notice_path": "0BSD",
+      "required_full_text_ids": "0BSD",
+      "detected_full_text_ids_heuristic": "0BSD;Apache-2.0",
+      "archive_checksum": "069323743400cb7ab06a8fe5c1ed911d36b6919ec531661d034c89083629595b",
+      "license_files_in_crate_tarball": [
+        "LICENSE-0BSD.txt",
+        "LICENSE-APACHE.txt"
+      ],
+      "confidence": "verified_actual_cargo_tree",
+      "status": "activated_runtime"
+    },
+    {
+      "name": "ipnet",
+      "version": "2.12.0",
+      "license": "MIT OR Apache-2.0",
+      "license_files": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "license_files_count": 2,
+      "license_file_root_in_license_prep": "licenses/crates/ipnet-2.12.0",
+      "scope": "runtime",
+      "also_used_by_host_build": false,
+      "evidence_status": "计划路径全文已检出",
+      "planned_notice_path": "MIT",
+      "required_full_text_ids": "MIT",
+      "detected_full_text_ids_heuristic": "Apache-2.0;MIT",
+      "archive_checksum": "d98f6fed1fde3f8c21bc40a1abb88dd75e67924f9cffc3ef95607bad8017f8e2",
+      "license_files_in_crate_tarball": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "confidence": "verified_actual_cargo_tree",
+      "status": "activated_runtime"
+    },
+    {
+      "name": "is_terminal_polyfill",
+      "version": "1.70.2",
+      "license": "MIT OR Apache-2.0",
+      "license_files": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "license_files_count": 2,
+      "license_file_root_in_license_prep": "licenses/crates/is_terminal_polyfill-1.70.2",
+      "scope": "runtime",
+      "also_used_by_host_build": false,
+      "evidence_status": "计划路径全文已检出",
+      "planned_notice_path": "MIT",
+      "required_full_text_ids": "MIT",
+      "detected_full_text_ids_heuristic": "Apache-2.0;MIT",
+      "archive_checksum": "a6cb138bb79a146c1bd460005623e142ef0181e3d0219cb493e02f7d08a35695",
+      "license_files_in_crate_tarball": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "confidence": "verified_actual_cargo_tree",
+      "status": "activated_runtime"
+    },
+    {
+      "name": "itoa",
+      "version": "1.0.18",
+      "license": "MIT OR Apache-2.0",
+      "license_files": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "license_files_count": 2,
+      "license_file_root_in_license_prep": "licenses/crates/itoa-1.0.18",
+      "scope": "runtime",
+      "also_used_by_host_build": false,
+      "evidence_status": "计划路径全文已检出",
+      "planned_notice_path": "MIT",
+      "required_full_text_ids": "MIT",
+      "detected_full_text_ids_heuristic": "Apache-2.0;MIT",
+      "archive_checksum": "8f42a60cbdf9a97f5d2305f08a87dc4e09308d1276d28c869c684d7777685682",
+      "license_files_in_crate_tarball": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "confidence": "verified_actual_cargo_tree",
+      "status": "activated_runtime"
+    },
+    {
+      "name": "keyvalues-parser",
+      "version": "0.2.3",
+      "license": "MIT OR Apache-2.0",
+      "license_files": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "license_files_count": 2,
+      "license_file_root_in_license_prep": "licenses/crates/keyvalues-parser-0.2.3",
+      "scope": "runtime",
+      "also_used_by_host_build": false,
+      "evidence_status": "计划路径全文已检出",
+      "planned_notice_path": "MIT",
+      "required_full_text_ids": "MIT",
+      "detected_full_text_ids_heuristic": "Apache-2.0;MIT",
+      "archive_checksum": "3b1d591f0c9482810347586bd2ae842bbd1fc4e0849283c611244930ff44e90f",
+      "license_files_in_crate_tarball": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "confidence": "verified_actual_cargo_tree",
+      "status": "activated_runtime"
+    },
+    {
+      "name": "keyvalues-serde",
+      "version": "0.2.3",
+      "license": "MIT OR Apache-2.0",
+      "license_files": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "license_files_count": 2,
+      "license_file_root_in_license_prep": "licenses/crates/keyvalues-serde-0.2.3",
+      "scope": "runtime",
+      "also_used_by_host_build": false,
+      "evidence_status": "计划路径全文已检出",
+      "planned_notice_path": "MIT",
+      "required_full_text_ids": "MIT",
+      "detected_full_text_ids_heuristic": "Apache-2.0;MIT",
+      "archive_checksum": "fe5bbd40795b21e78109367a739c00365345b9b8c487ef2fd89e6d0e6f9e31f1",
+      "license_files_in_crate_tarball": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "confidence": "verified_actual_cargo_tree",
+      "status": "activated_runtime"
+    },
+    {
+      "name": "libc",
+      "version": "0.2.186",
+      "license": "MIT OR Apache-2.0",
+      "license_files": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "license_files_count": 2,
+      "license_file_root_in_license_prep": "licenses/crates/libc-0.2.186",
+      "scope": "runtime",
+      "also_used_by_host_build": false,
+      "evidence_status": "计划路径全文已检出",
+      "planned_notice_path": "MIT",
+      "required_full_text_ids": "MIT",
+      "detected_full_text_ids_heuristic": "Apache-2.0;MIT",
+      "archive_checksum": "68ab91017fe16c622486840e4c83c9a37afeff978bd239b5293d61ece587de66",
+      "license_files_in_crate_tarball": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "confidence": "verified_actual_cargo_tree",
+      "status": "activated_runtime"
+    },
+    {
+      "name": "libloading",
+      "version": "0.9.0",
+      "license": "ISC",
+      "license_files": [
+        "LICENSE"
+      ],
+      "license_files_count": 1,
+      "license_file_root_in_license_prep": "licenses/crates/libloading-0.9.0",
+      "scope": "runtime",
+      "also_used_by_host_build": false,
+      "evidence_status": "计划路径全文已检出",
+      "planned_notice_path": "ISC",
+      "required_full_text_ids": "ISC",
+      "detected_full_text_ids_heuristic": "ISC",
+      "archive_checksum": "754ca22de805bb5744484a5b151a9e1a8e837d5dc232c2d7d8c2e3492edc8b60",
+      "license_files_in_crate_tarball": [
+        "LICENSE"
+      ],
+      "confidence": "verified_actual_cargo_tree",
+      "status": "activated_runtime"
+    },
+    {
+      "name": "litemap",
+      "version": "0.8.2",
+      "license": "Unicode-3.0",
+      "license_files": [
+        "LICENSE"
+      ],
+      "license_files_count": 1,
+      "license_file_root_in_license_prep": "licenses/crates/litemap-0.8.2",
+      "scope": "runtime",
+      "also_used_by_host_build": false,
+      "evidence_status": "计划路径全文已检出",
+      "planned_notice_path": "Unicode-3.0",
+      "required_full_text_ids": "Unicode-3.0",
+      "detected_full_text_ids_heuristic": "Unicode-3.0",
+      "archive_checksum": "92daf443525c4cce67b150400bc2316076100ce0b3686209eb8cf3c31612e6f0",
+      "license_files_in_crate_tarball": [
+        "LICENSE"
+      ],
+      "confidence": "verified_actual_cargo_tree",
+      "status": "activated_runtime"
+    },
+    {
+      "name": "log",
+      "version": "0.4.29",
+      "license": "MIT OR Apache-2.0",
+      "license_files": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "license_files_count": 2,
+      "license_file_root_in_license_prep": "licenses/crates/log-0.4.29",
+      "scope": "runtime",
+      "also_used_by_host_build": false,
+      "evidence_status": "计划路径全文已检出",
+      "planned_notice_path": "MIT",
+      "required_full_text_ids": "MIT",
+      "detected_full_text_ids_heuristic": "Apache-2.0;MIT",
+      "archive_checksum": "5e5032e24019045c762d3c0f28f5b6b8bbf38563a65908389bf7978758920897",
+      "license_files_in_crate_tarball": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "confidence": "verified_actual_cargo_tree",
+      "status": "activated_runtime"
+    },
+    {
+      "name": "memchr",
+      "version": "2.8.0",
+      "license": "Unlicense OR MIT",
+      "license_files": [
+        "COPYING",
+        "LICENSE-MIT",
+        "UNLICENSE"
+      ],
+      "license_files_count": 3,
+      "license_file_root_in_license_prep": "licenses/crates/memchr-2.8.0",
+      "scope": "runtime",
+      "also_used_by_host_build": false,
+      "evidence_status": "计划路径全文已检出",
+      "planned_notice_path": "MIT",
+      "required_full_text_ids": "MIT",
+      "detected_full_text_ids_heuristic": "MIT;Unlicense",
+      "archive_checksum": "f8ca58f447f06ed17d5fc4043ce1b10dd205e060fb3ce5b979b8ed8e59ff3f79",
+      "license_files_in_crate_tarball": [
+        "COPYING",
+        "LICENSE-MIT",
+        "UNLICENSE"
+      ],
+      "confidence": "verified_actual_cargo_tree",
+      "status": "activated_runtime"
+    },
+    {
+      "name": "mime",
+      "version": "0.3.17",
+      "license": "MIT OR Apache-2.0",
+      "license_files": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "license_files_count": 2,
+      "license_file_root_in_license_prep": "licenses/crates/mime-0.3.17",
+      "scope": "runtime",
+      "also_used_by_host_build": false,
+      "evidence_status": "计划路径全文已检出",
+      "planned_notice_path": "MIT",
+      "required_full_text_ids": "MIT",
+      "detected_full_text_ids_heuristic": "Apache-2.0;MIT",
+      "archive_checksum": "6877bb514081ee2a7ff5ef9de3281f14a4dd4bceac4c09388074a6b5df8a139a",
+      "license_files_in_crate_tarball": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "confidence": "verified_actual_cargo_tree",
+      "status": "activated_runtime"
+    },
+    {
+      "name": "miniz_oxide",
+      "version": "0.8.9",
+      "license": "MIT OR Zlib OR Apache-2.0",
+      "license_files": [
+        "LICENSE",
+        "LICENSE-APACHE.md",
+        "LICENSE-MIT.md",
+        "LICENSE-ZLIB.md"
+      ],
+      "license_files_count": 4,
+      "license_file_root_in_license_prep": "licenses/crates/miniz_oxide-0.8.9",
+      "scope": "runtime",
+      "also_used_by_host_build": false,
+      "evidence_status": "计划路径全文已检出",
+      "planned_notice_path": "MIT",
+      "required_full_text_ids": "MIT",
+      "detected_full_text_ids_heuristic": "Apache-2.0;MIT;Zlib",
+      "archive_checksum": "1fa76a2c86f704bdb222d66965fb3d63269ce38518b83cb0575fca855ebb6316",
+      "license_files_in_crate_tarball": [
+        "LICENSE",
+        "LICENSE-APACHE.md",
+        "LICENSE-MIT.md",
+        "LICENSE-ZLIB.md"
+      ],
+      "confidence": "verified_actual_cargo_tree",
+      "status": "activated_runtime"
+    },
+    {
+      "name": "mio",
+      "version": "1.2.0",
+      "license": "MIT",
+      "license_files": [
+        "LICENSE"
+      ],
+      "license_files_count": 1,
+      "license_file_root_in_license_prep": "licenses/crates/mio-1.2.0",
+      "scope": "runtime",
+      "also_used_by_host_build": false,
+      "evidence_status": "计划路径全文已检出",
+      "planned_notice_path": "MIT",
+      "required_full_text_ids": "MIT",
+      "detected_full_text_ids_heuristic": "MIT",
+      "archive_checksum": "50b7e5b27aa02a74bac8c3f23f448f8d87ff11f92d3aac1a6ed369ee08cc56c1",
+      "license_files_in_crate_tarball": [
+        "LICENSE"
+      ],
+      "confidence": "verified_actual_cargo_tree",
+      "status": "activated_runtime"
+    },
+    {
+      "name": "once_cell",
+      "version": "1.21.4",
+      "license": "MIT OR Apache-2.0",
+      "license_files": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "license_files_count": 2,
+      "license_file_root_in_license_prep": "licenses/crates/once_cell-1.21.4",
+      "scope": "runtime",
+      "also_used_by_host_build": false,
+      "evidence_status": "计划路径全文已检出",
+      "planned_notice_path": "MIT",
+      "required_full_text_ids": "MIT",
+      "detected_full_text_ids_heuristic": "Apache-2.0;MIT",
+      "archive_checksum": "9f7c3e4beb33f85d45ae3e3a1792185706c8e16d043238c593331cc7cd313b50",
+      "license_files_in_crate_tarball": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "confidence": "verified_actual_cargo_tree",
+      "status": "activated_runtime"
+    },
+    {
+      "name": "once_cell_polyfill",
+      "version": "1.70.2",
+      "license": "MIT OR Apache-2.0",
+      "license_files": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "license_files_count": 2,
+      "license_file_root_in_license_prep": "licenses/crates/once_cell_polyfill-1.70.2",
+      "scope": "runtime",
+      "also_used_by_host_build": false,
+      "evidence_status": "计划路径全文已检出",
+      "planned_notice_path": "MIT",
+      "required_full_text_ids": "MIT",
+      "detected_full_text_ids_heuristic": "Apache-2.0;MIT",
+      "archive_checksum": "384b8ab6d37215f3c5301a95a4accb5d64aa607f1fcb26a11b5303878451b4fe",
+      "license_files_in_crate_tarball": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "confidence": "verified_actual_cargo_tree",
+      "status": "activated_runtime"
+    },
+    {
+      "name": "percent-encoding",
+      "version": "2.3.2",
+      "license": "MIT OR Apache-2.0",
+      "license_files": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "license_files_count": 2,
+      "license_file_root_in_license_prep": "licenses/crates/percent-encoding-2.3.2",
+      "scope": "runtime",
+      "also_used_by_host_build": false,
+      "evidence_status": "计划路径全文已检出",
+      "planned_notice_path": "MIT",
+      "required_full_text_ids": "MIT",
+      "detected_full_text_ids_heuristic": "Apache-2.0;MIT",
+      "archive_checksum": "9b4f627cb1b25917193a259e49bdad08f671f8d9708acfd5fe0a8c1455d87220",
+      "license_files_in_crate_tarball": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "confidence": "verified_actual_cargo_tree",
+      "status": "activated_runtime"
+    },
+    {
+      "name": "pest",
+      "version": "2.8.6",
+      "license": "MIT OR Apache-2.0",
+      "license_files": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "license_files_count": 2,
+      "license_file_root_in_license_prep": "licenses/crates/pest-2.8.6",
+      "scope": "runtime",
+      "also_used_by_host_build": false,
+      "evidence_status": "计划路径全文已检出",
+      "planned_notice_path": "MIT",
+      "required_full_text_ids": "MIT",
+      "detected_full_text_ids_heuristic": "Apache-2.0;MIT",
+      "archive_checksum": "e0848c601009d37dfa3430c4666e147e49cdcf1b92ecd3e63657d8a5f19da662",
+      "license_files_in_crate_tarball": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "confidence": "verified_actual_cargo_tree",
+      "status": "activated_runtime"
+    },
+    {
+      "name": "pin-project-lite",
+      "version": "0.2.17",
+      "license": "Apache-2.0 OR MIT",
+      "license_files": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "license_files_count": 2,
+      "license_file_root_in_license_prep": "licenses/crates/pin-project-lite-0.2.17",
+      "scope": "runtime",
+      "also_used_by_host_build": false,
+      "evidence_status": "计划路径全文已检出",
+      "planned_notice_path": "MIT",
+      "required_full_text_ids": "MIT",
+      "detected_full_text_ids_heuristic": "Apache-2.0;MIT",
+      "archive_checksum": "a89322df9ebe1c1578d689c92318e070967d1042b512afbe49518723f4e6d5cd",
+      "license_files_in_crate_tarball": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "confidence": "verified_actual_cargo_tree",
+      "status": "activated_runtime"
+    },
+    {
+      "name": "potential_utf",
+      "version": "0.1.5",
+      "license": "Unicode-3.0",
+      "license_files": [
+        "LICENSE"
+      ],
+      "license_files_count": 1,
+      "license_file_root_in_license_prep": "licenses/crates/potential_utf-0.1.5",
+      "scope": "runtime",
+      "also_used_by_host_build": false,
+      "evidence_status": "计划路径全文已检出",
+      "planned_notice_path": "Unicode-3.0",
+      "required_full_text_ids": "Unicode-3.0",
+      "detected_full_text_ids_heuristic": "Unicode-3.0",
+      "archive_checksum": "0103b1cef7ec0cf76490e969665504990193874ea05c85ff9bab8b911d0a0564",
+      "license_files_in_crate_tarball": [
+        "LICENSE"
+      ],
+      "confidence": "verified_actual_cargo_tree",
+      "status": "activated_runtime"
+    },
+    {
+      "name": "quick-xml",
+      "version": "0.40.0",
+      "license": "MIT",
+      "license_files": [
+        "LICENSE-MIT.md"
+      ],
+      "license_files_count": 1,
+      "license_file_root_in_license_prep": "licenses/crates/quick-xml-0.40.0",
+      "scope": "runtime",
+      "also_used_by_host_build": false,
+      "evidence_status": "计划路径全文已检出",
+      "planned_notice_path": "MIT",
+      "required_full_text_ids": "MIT",
+      "detected_full_text_ids_heuristic": "MIT",
+      "archive_checksum": "0b7315c86b26aaef0321fba33c9dcc160da659c6a9d278f0f6a5656d6561c03b",
+      "license_files_in_crate_tarball": [
+        "LICENSE-MIT.md"
+      ],
+      "confidence": "verified_actual_cargo_tree",
+      "status": "activated_runtime"
+    },
+    {
+      "name": "recvmsg",
+      "version": "1.0.0",
+      "license": "0BSD",
+      "license_files": [
+        "LICENSE.txt"
+      ],
+      "license_files_count": 1,
+      "license_file_root_in_license_prep": "licenses/crates/recvmsg-1.0.0",
+      "scope": "runtime",
+      "also_used_by_host_build": false,
+      "evidence_status": "计划路径全文已检出",
+      "planned_notice_path": "0BSD",
+      "required_full_text_ids": "0BSD",
+      "detected_full_text_ids_heuristic": "0BSD",
+      "archive_checksum": "d3edd4d5d42c92f0a659926464d4cce56b562761267ecf0f469d85b7de384175",
+      "license_files_in_crate_tarball": [
+        "LICENSE.txt"
+      ],
+      "confidence": "verified_actual_cargo_tree",
+      "status": "activated_runtime"
+    },
+    {
+      "name": "reqwest",
+      "version": "0.13.3",
+      "license": "MIT OR Apache-2.0",
+      "license_files": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "license_files_count": 2,
+      "license_file_root_in_license_prep": "licenses/crates/reqwest-0.13.3",
+      "scope": "runtime",
+      "also_used_by_host_build": false,
+      "evidence_status": "计划路径全文已检出",
+      "planned_notice_path": "MIT",
+      "required_full_text_ids": "MIT",
+      "detected_full_text_ids_heuristic": "Apache-2.0;MIT",
+      "archive_checksum": "62e0021ea2c22aed41653bc7e1419abb2c97e038ff2c33d0e1309e49a97deec0",
+      "license_files_in_crate_tarball": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "confidence": "verified_actual_cargo_tree",
+      "status": "activated_runtime"
+    },
+    {
+      "name": "rustls",
+      "version": "0.23.40",
+      "license": "Apache-2.0 OR ISC OR MIT",
+      "license_files": [
+        "LICENSE-APACHE",
+        "LICENSE-ISC",
+        "LICENSE-MIT"
+      ],
+      "license_files_count": 3,
+      "license_file_root_in_license_prep": "licenses/crates/rustls-0.23.40",
+      "scope": "runtime",
+      "also_used_by_host_build": false,
+      "evidence_status": "计划路径全文已检出",
+      "planned_notice_path": "MIT",
+      "required_full_text_ids": "MIT",
+      "detected_full_text_ids_heuristic": "Apache-2.0;ISC;MIT",
+      "archive_checksum": "ef86cd5876211988985292b91c96a8f2d298df24e75989a43a3c73f2d4d8168b",
+      "license_files_in_crate_tarball": [
+        "LICENSE-APACHE",
+        "LICENSE-ISC",
+        "LICENSE-MIT"
+      ],
+      "confidence": "verified_actual_cargo_tree",
+      "status": "activated_runtime"
+    },
+    {
+      "name": "rustls-pki-types",
+      "version": "1.14.1",
+      "license": "MIT OR Apache-2.0",
+      "license_files": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "license_files_count": 2,
+      "license_file_root_in_license_prep": "licenses/crates/rustls-pki-types-1.14.1",
+      "scope": "runtime",
+      "also_used_by_host_build": false,
+      "evidence_status": "计划路径全文已检出",
+      "planned_notice_path": "MIT",
+      "required_full_text_ids": "MIT",
+      "detected_full_text_ids_heuristic": "Apache-2.0;MIT",
+      "archive_checksum": "30a7197ae7eb376e574fe940d068c30fe0462554a3ddbe4eca7838e049c937a9",
+      "license_files_in_crate_tarball": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "confidence": "verified_actual_cargo_tree",
+      "status": "activated_runtime"
+    },
+    {
+      "name": "rustls-platform-verifier",
+      "version": "0.7.0",
+      "license": "MIT OR Apache-2.0",
+      "license_files": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "license_files_count": 2,
+      "license_file_root_in_license_prep": "licenses/crates/rustls-platform-verifier-0.7.0",
+      "scope": "runtime",
+      "also_used_by_host_build": false,
+      "evidence_status": "计划路径全文已检出",
+      "planned_notice_path": "MIT",
+      "required_full_text_ids": "MIT",
+      "detected_full_text_ids_heuristic": "Apache-2.0;MIT",
+      "archive_checksum": "26d1e2536ce4f35f4846aa13bff16bd0ff40157cdb14cc056c7b14ba41233ba0",
+      "license_files_in_crate_tarball": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "confidence": "verified_actual_cargo_tree",
+      "status": "activated_runtime"
+    },
+    {
+      "name": "rustls-webpki",
+      "version": "0.103.13",
+      "license": "ISC",
+      "license_files": [
+        "LICENSE"
+      ],
+      "license_files_count": 1,
+      "license_file_root_in_license_prep": "licenses/crates/rustls-webpki-0.103.13",
+      "scope": "runtime",
+      "also_used_by_host_build": false,
+      "evidence_status": "计划路径全文已检出",
+      "planned_notice_path": "ISC",
+      "required_full_text_ids": "ISC",
+      "detected_full_text_ids_heuristic": "ISC",
+      "archive_checksum": "61c429a8649f110dddef65e2a5ad240f747e85f7758a6bccc7e5777bd33f756e",
+      "license_files_in_crate_tarball": [
+        "LICENSE"
+      ],
+      "confidence": "verified_actual_cargo_tree",
+      "status": "activated_runtime"
+    },
+    {
+      "name": "serde",
+      "version": "1.0.228",
+      "license": "MIT OR Apache-2.0",
+      "license_files": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "license_files_count": 2,
+      "license_file_root_in_license_prep": "licenses/crates/serde-1.0.228",
+      "scope": "runtime",
+      "also_used_by_host_build": true,
+      "evidence_status": "计划路径全文已检出",
+      "planned_notice_path": "MIT",
+      "required_full_text_ids": "MIT",
+      "detected_full_text_ids_heuristic": "Apache-2.0;MIT",
+      "archive_checksum": "9a8e94ea7f378bd32cbbd37198a4a91436180c5bb472411e48b5ec2e2124ae9e",
+      "license_files_in_crate_tarball": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "confidence": "verified_actual_cargo_tree",
+      "status": "activated_runtime"
+    },
+    {
+      "name": "serde_core",
+      "version": "1.0.228",
+      "license": "MIT OR Apache-2.0",
+      "license_files": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "license_files_count": 2,
+      "license_file_root_in_license_prep": "licenses/crates/serde_core-1.0.228",
+      "scope": "runtime",
+      "also_used_by_host_build": true,
+      "evidence_status": "计划路径全文已检出",
+      "planned_notice_path": "MIT",
+      "required_full_text_ids": "MIT",
+      "detected_full_text_ids_heuristic": "Apache-2.0;MIT",
+      "archive_checksum": "41d385c7d4ca58e59fc732af25c3983b67ac852c1a25000afe1175de458b67ad",
+      "license_files_in_crate_tarball": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "confidence": "verified_actual_cargo_tree",
+      "status": "activated_runtime"
+    },
+    {
+      "name": "serde_json",
+      "version": "1.0.149",
+      "license": "MIT OR Apache-2.0",
+      "license_files": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "license_files_count": 2,
+      "license_file_root_in_license_prep": "licenses/crates/serde_json-1.0.149",
+      "scope": "runtime",
+      "also_used_by_host_build": false,
+      "evidence_status": "计划路径全文已检出",
+      "planned_notice_path": "MIT",
+      "required_full_text_ids": "MIT",
+      "detected_full_text_ids_heuristic": "Apache-2.0;MIT",
+      "archive_checksum": "83fc039473c5595ace860d8c4fafa220ff474b3fc6bfdb4293327f1a37e94d86",
+      "license_files_in_crate_tarball": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "confidence": "verified_actual_cargo_tree",
+      "status": "activated_runtime"
+    },
+    {
+      "name": "simd-adler32",
+      "version": "0.3.8",
+      "license": "MIT",
+      "license_files": [
+        "LICENSE.md"
+      ],
+      "license_files_count": 1,
+      "license_file_root_in_license_prep": "licenses/crates/simd-adler32-0.3.8",
+      "scope": "runtime",
+      "also_used_by_host_build": false,
+      "evidence_status": "计划路径全文已检出",
+      "planned_notice_path": "MIT",
+      "required_full_text_ids": "MIT",
+      "detected_full_text_ids_heuristic": "MIT",
+      "archive_checksum": "e320a6c5ad31d271ad523dcf3ad13e2767ad8b1cb8f047f75a8aeaf8da139da2",
+      "license_files_in_crate_tarball": [
+        "LICENSE.md"
+      ],
+      "confidence": "verified_actual_cargo_tree",
+      "status": "activated_runtime"
+    },
+    {
+      "name": "slab",
+      "version": "0.4.12",
+      "license": "MIT",
+      "license_files": [
+        "LICENSE"
+      ],
+      "license_files_count": 1,
+      "license_file_root_in_license_prep": "licenses/crates/slab-0.4.12",
+      "scope": "runtime",
+      "also_used_by_host_build": false,
+      "evidence_status": "计划路径全文已检出",
+      "planned_notice_path": "MIT",
+      "required_full_text_ids": "MIT",
+      "detected_full_text_ids_heuristic": "MIT",
+      "archive_checksum": "0c790de23124f9ab44544d7ac05d60440adc586479ce501c1d6d7da3cd8c9cf5",
+      "license_files_in_crate_tarball": [
+        "LICENSE"
+      ],
+      "confidence": "verified_actual_cargo_tree",
+      "status": "activated_runtime"
+    },
+    {
+      "name": "smallvec",
+      "version": "1.15.1",
+      "license": "MIT OR Apache-2.0",
+      "license_files": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "license_files_count": 2,
+      "license_file_root_in_license_prep": "licenses/crates/smallvec-1.15.1",
+      "scope": "runtime",
+      "also_used_by_host_build": false,
+      "evidence_status": "计划路径全文已检出",
+      "planned_notice_path": "MIT",
+      "required_full_text_ids": "MIT",
+      "detected_full_text_ids_heuristic": "Apache-2.0;MIT",
+      "archive_checksum": "67b1b7a3b5fe4f1376887184045fcf45c69e92af734b7aaddc05fb777b6fbd03",
+      "license_files_in_crate_tarball": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "confidence": "verified_actual_cargo_tree",
+      "status": "activated_runtime"
+    },
+    {
+      "name": "socket2",
+      "version": "0.6.3",
+      "license": "MIT OR Apache-2.0",
+      "license_files": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "license_files_count": 2,
+      "license_file_root_in_license_prep": "licenses/crates/socket2-0.6.3",
+      "scope": "runtime",
+      "also_used_by_host_build": false,
+      "evidence_status": "计划路径全文已检出",
+      "planned_notice_path": "MIT",
+      "required_full_text_ids": "MIT",
+      "detected_full_text_ids_heuristic": "Apache-2.0;MIT",
+      "archive_checksum": "3a766e1110788c36f4fa1c2b71b387a7815aa65f88ce0229841826633d93723e",
+      "license_files_in_crate_tarball": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "confidence": "verified_actual_cargo_tree",
+      "status": "activated_runtime"
+    },
+    {
+      "name": "stable_deref_trait",
+      "version": "1.2.1",
+      "license": "MIT OR Apache-2.0",
+      "license_files": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "license_files_count": 2,
+      "license_file_root_in_license_prep": "licenses/crates/stable_deref_trait-1.2.1",
+      "scope": "runtime",
+      "also_used_by_host_build": false,
+      "evidence_status": "计划路径全文已检出",
+      "planned_notice_path": "MIT",
+      "required_full_text_ids": "MIT",
+      "detected_full_text_ids_heuristic": "Apache-2.0;MIT",
+      "archive_checksum": "6ce2be8dc25455e1f91df71bfa12ad37d7af1092ae736f3a6cd0e37bc7810596",
+      "license_files_in_crate_tarball": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "confidence": "verified_actual_cargo_tree",
+      "status": "activated_runtime"
+    },
+    {
+      "name": "strsim",
+      "version": "0.11.1",
+      "license": "MIT",
+      "license_files": [
+        "LICENSE"
+      ],
+      "license_files_count": 1,
+      "license_file_root_in_license_prep": "licenses/crates/strsim-0.11.1",
+      "scope": "runtime",
+      "also_used_by_host_build": false,
+      "evidence_status": "计划路径全文已检出",
+      "planned_notice_path": "MIT",
+      "required_full_text_ids": "MIT",
+      "detected_full_text_ids_heuristic": "MIT",
+      "archive_checksum": "7da8b5736845d9f2fcb837ea5d9e2628564b3b043a70948a3f0b778838c5fb4f",
+      "license_files_in_crate_tarball": [
+        "LICENSE"
+      ],
+      "confidence": "verified_actual_cargo_tree",
+      "status": "activated_runtime"
+    },
+    {
+      "name": "subtle",
+      "version": "2.6.1",
+      "license": "BSD-3-Clause",
+      "license_files": [
+        "LICENSE"
+      ],
+      "license_files_count": 1,
+      "license_file_root_in_license_prep": "licenses/crates/subtle-2.6.1",
+      "scope": "runtime",
+      "also_used_by_host_build": false,
+      "evidence_status": "计划路径全文已检出",
+      "planned_notice_path": "BSD-3-Clause",
+      "required_full_text_ids": "BSD-3-Clause",
+      "detected_full_text_ids_heuristic": "BSD-3-Clause",
+      "archive_checksum": "13c2bddecc57b384dee18652358fb23172facb8a2c51ccc10d74c157bdea3292",
+      "license_files_in_crate_tarball": [
+        "LICENSE"
+      ],
+      "confidence": "verified_actual_cargo_tree",
+      "status": "activated_runtime"
+    },
+    {
+      "name": "sync_wrapper",
+      "version": "1.0.2",
+      "license": "Apache-2.0",
+      "license_files": [
+        "LICENSE"
+      ],
+      "license_files_count": 1,
+      "license_file_root_in_license_prep": "licenses/crates/sync_wrapper-1.0.2",
+      "scope": "runtime",
+      "also_used_by_host_build": false,
+      "evidence_status": "计划路径全文已检出",
+      "planned_notice_path": "Apache-2.0",
+      "required_full_text_ids": "Apache-2.0",
+      "detected_full_text_ids_heuristic": "Apache-2.0",
+      "archive_checksum": "0bf256ce5efdfa370213c1dabab5935a12e49f2c58d15e9eac2870d3b4f27263",
+      "license_files_in_crate_tarball": [
+        "LICENSE"
+      ],
+      "confidence": "verified_actual_cargo_tree",
+      "status": "activated_runtime"
+    },
+    {
+      "name": "tinystr",
+      "version": "0.8.3",
+      "license": "Unicode-3.0",
+      "license_files": [
+        "LICENSE"
+      ],
+      "license_files_count": 1,
+      "license_file_root_in_license_prep": "licenses/crates/tinystr-0.8.3",
+      "scope": "runtime",
+      "also_used_by_host_build": false,
+      "evidence_status": "计划路径全文已检出",
+      "planned_notice_path": "Unicode-3.0",
+      "required_full_text_ids": "Unicode-3.0",
+      "detected_full_text_ids_heuristic": "Unicode-3.0",
+      "archive_checksum": "c8323304221c2a851516f22236c5722a72eaa19749016521d6dff0824447d96d",
+      "license_files_in_crate_tarball": [
+        "LICENSE"
+      ],
+      "confidence": "verified_actual_cargo_tree",
+      "status": "activated_runtime"
+    },
+    {
+      "name": "tokio",
+      "version": "1.52.3",
+      "license": "MIT",
+      "license_files": [
+        "LICENSE"
+      ],
+      "license_files_count": 1,
+      "license_file_root_in_license_prep": "licenses/crates/tokio-1.52.3",
+      "scope": "runtime",
+      "also_used_by_host_build": false,
+      "evidence_status": "计划路径全文已检出",
+      "planned_notice_path": "MIT",
+      "required_full_text_ids": "MIT",
+      "detected_full_text_ids_heuristic": "MIT",
+      "archive_checksum": "8fc7f01b389ac15039e4dc9531aa973a135d7a4135281b12d7c1bc79fd57fffe",
+      "license_files_in_crate_tarball": [
+        "LICENSE"
+      ],
+      "confidence": "verified_actual_cargo_tree",
+      "status": "activated_runtime"
+    },
+    {
+      "name": "tokio-rustls",
+      "version": "0.26.4",
+      "license": "MIT OR Apache-2.0",
+      "license_files": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "license_files_count": 2,
+      "license_file_root_in_license_prep": "licenses/crates/tokio-rustls-0.26.4",
+      "scope": "runtime",
+      "also_used_by_host_build": false,
+      "evidence_status": "计划路径全文已检出",
+      "planned_notice_path": "MIT",
+      "required_full_text_ids": "MIT",
+      "detected_full_text_ids_heuristic": "Apache-2.0;MIT",
+      "archive_checksum": "1729aa945f29d91ba541258c8df89027d5792d85a8841fb65e8bf0f4ede4ef61",
+      "license_files_in_crate_tarball": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "confidence": "verified_actual_cargo_tree",
+      "status": "activated_runtime"
+    },
+    {
+      "name": "tokio-util",
+      "version": "0.7.18",
+      "license": "MIT",
+      "license_files": [
+        "LICENSE"
+      ],
+      "license_files_count": 1,
+      "license_file_root_in_license_prep": "licenses/crates/tokio-util-0.7.18",
+      "scope": "runtime",
+      "also_used_by_host_build": false,
+      "evidence_status": "计划路径全文已检出",
+      "planned_notice_path": "MIT",
+      "required_full_text_ids": "MIT",
+      "detected_full_text_ids_heuristic": "MIT",
+      "archive_checksum": "9ae9cec805b01e8fc3fd2fe289f89149a9b66dd16786abd8b19cfa7b48cb0098",
+      "license_files_in_crate_tarball": [
+        "LICENSE"
+      ],
+      "confidence": "verified_actual_cargo_tree",
+      "status": "activated_runtime"
+    },
+    {
+      "name": "tower",
+      "version": "0.5.3",
+      "license": "MIT",
+      "license_files": [
+        "LICENSE"
+      ],
+      "license_files_count": 1,
+      "license_file_root_in_license_prep": "licenses/crates/tower-0.5.3",
+      "scope": "runtime",
+      "also_used_by_host_build": false,
+      "evidence_status": "计划路径全文已检出",
+      "planned_notice_path": "MIT",
+      "required_full_text_ids": "MIT",
+      "detected_full_text_ids_heuristic": "MIT",
+      "archive_checksum": "ebe5ef63511595f1344e2d5cfa636d973292adc0eec1f0ad45fae9f0851ab1d4",
+      "license_files_in_crate_tarball": [
+        "LICENSE"
+      ],
+      "confidence": "verified_actual_cargo_tree",
+      "status": "activated_runtime"
+    },
+    {
+      "name": "tower-http",
+      "version": "0.6.10",
+      "license": "MIT",
+      "license_files": [
+        "LICENSE"
+      ],
+      "license_files_count": 1,
+      "license_file_root_in_license_prep": "licenses/crates/tower-http-0.6.10",
+      "scope": "runtime",
+      "also_used_by_host_build": false,
+      "evidence_status": "计划路径全文已检出",
+      "planned_notice_path": "MIT",
+      "required_full_text_ids": "MIT",
+      "detected_full_text_ids_heuristic": "MIT",
+      "archive_checksum": "68d6fdd9f81c2819c9a8b0e0cd91660e7746a8e6ea2ba7c6b2b057985f6bcb51",
+      "license_files_in_crate_tarball": [
+        "LICENSE"
+      ],
+      "confidence": "verified_actual_cargo_tree",
+      "status": "activated_runtime"
+    },
+    {
+      "name": "tower-layer",
+      "version": "0.3.3",
+      "license": "MIT",
+      "license_files": [
+        "LICENSE"
+      ],
+      "license_files_count": 1,
+      "license_file_root_in_license_prep": "licenses/crates/tower-layer-0.3.3",
+      "scope": "runtime",
+      "also_used_by_host_build": false,
+      "evidence_status": "计划路径全文已检出",
+      "planned_notice_path": "MIT",
+      "required_full_text_ids": "MIT",
+      "detected_full_text_ids_heuristic": "MIT",
+      "archive_checksum": "121c2a6cda46980bb0fcd1647ffaf6cd3fc79a013de288782836f6df9c48780e",
+      "license_files_in_crate_tarball": [
+        "LICENSE"
+      ],
+      "confidence": "verified_actual_cargo_tree",
+      "status": "activated_runtime"
+    },
+    {
+      "name": "tower-service",
+      "version": "0.3.3",
+      "license": "MIT",
+      "license_files": [
+        "LICENSE"
+      ],
+      "license_files_count": 1,
+      "license_file_root_in_license_prep": "licenses/crates/tower-service-0.3.3",
+      "scope": "runtime",
+      "also_used_by_host_build": false,
+      "evidence_status": "计划路径全文已检出",
+      "planned_notice_path": "MIT",
+      "required_full_text_ids": "MIT",
+      "detected_full_text_ids_heuristic": "MIT",
+      "archive_checksum": "8df9b6e13f2d32c91b9bd719c00d1958837bc7dec474d94952798cc8e69eeec3",
+      "license_files_in_crate_tarball": [
+        "LICENSE"
+      ],
+      "confidence": "verified_actual_cargo_tree",
+      "status": "activated_runtime"
+    },
+    {
+      "name": "tracing",
+      "version": "0.1.44",
+      "license": "MIT",
+      "license_files": [
+        "LICENSE"
+      ],
+      "license_files_count": 1,
+      "license_file_root_in_license_prep": "licenses/crates/tracing-0.1.44",
+      "scope": "runtime",
+      "also_used_by_host_build": false,
+      "evidence_status": "计划路径全文已检出",
+      "planned_notice_path": "MIT",
+      "required_full_text_ids": "MIT",
+      "detected_full_text_ids_heuristic": "MIT",
+      "archive_checksum": "63e71662fa4b2a2c3a26f570f037eb95bb1f85397f3cd8076caed2f026a6d100",
+      "license_files_in_crate_tarball": [
+        "LICENSE"
+      ],
+      "confidence": "verified_actual_cargo_tree",
+      "status": "activated_runtime"
+    },
+    {
+      "name": "tracing-core",
+      "version": "0.1.36",
+      "license": "MIT",
+      "license_files": [
+        "LICENSE",
+        "src/spin/LICENSE"
+      ],
+      "license_files_count": 2,
+      "license_file_root_in_license_prep": "licenses/crates/tracing-core-0.1.36",
+      "scope": "runtime",
+      "also_used_by_host_build": false,
+      "evidence_status": "计划路径全文已检出",
+      "planned_notice_path": "MIT",
+      "required_full_text_ids": "MIT",
+      "detected_full_text_ids_heuristic": "MIT",
+      "archive_checksum": "db97caf9d906fbde555dd62fa95ddba9eecfd14cb388e4f491a66d74cd5fb79a",
+      "license_files_in_crate_tarball": [
+        "LICENSE",
+        "src/spin/LICENSE"
+      ],
+      "confidence": "verified_actual_cargo_tree",
+      "status": "activated_runtime"
+    },
+    {
+      "name": "try-lock",
+      "version": "0.2.5",
+      "license": "MIT",
+      "license_files": [
+        "LICENSE"
+      ],
+      "license_files_count": 1,
+      "license_file_root_in_license_prep": "licenses/crates/try-lock-0.2.5",
+      "scope": "runtime",
+      "also_used_by_host_build": false,
+      "evidence_status": "计划路径全文已检出",
+      "planned_notice_path": "MIT",
+      "required_full_text_ids": "MIT",
+      "detected_full_text_ids_heuristic": "MIT",
+      "archive_checksum": "e421abadd41a4225275504ea4d6566923418b7f05506fbc9c0fe86ba7396114b",
+      "license_files_in_crate_tarball": [
+        "LICENSE"
+      ],
+      "confidence": "verified_actual_cargo_tree",
+      "status": "activated_runtime"
+    },
+    {
+      "name": "ucd-trie",
+      "version": "0.1.7",
+      "license": "MIT OR Apache-2.0",
+      "license_files": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "license_files_count": 2,
+      "license_file_root_in_license_prep": "licenses/crates/ucd-trie-0.1.7",
+      "scope": "runtime",
+      "also_used_by_host_build": false,
+      "evidence_status": "计划路径全文已检出",
+      "planned_notice_path": "MIT",
+      "required_full_text_ids": "MIT",
+      "detected_full_text_ids_heuristic": "Apache-2.0;MIT",
+      "archive_checksum": "2896d95c02a80c6d6a5d6e953d479f5ddf2dfdb6a244441010e373ac0fb88971",
+      "license_files_in_crate_tarball": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "confidence": "verified_actual_cargo_tree",
+      "status": "activated_runtime"
+    },
+    {
+      "name": "untrusted",
+      "version": "0.9.0",
+      "license": "ISC",
+      "license_files": [
+        "LICENSE.txt"
+      ],
+      "license_files_count": 1,
+      "license_file_root_in_license_prep": "licenses/crates/untrusted-0.9.0",
+      "scope": "runtime",
+      "also_used_by_host_build": false,
+      "evidence_status": "计划路径全文已检出",
+      "planned_notice_path": "ISC",
+      "required_full_text_ids": "ISC",
+      "detected_full_text_ids_heuristic": "ISC",
+      "archive_checksum": "8ecb6da28b8a351d773b68d5825ac39017e680750f980f3a1a85cd8dd28a47c1",
+      "license_files_in_crate_tarball": [
+        "LICENSE.txt"
+      ],
+      "confidence": "verified_actual_cargo_tree",
+      "status": "activated_runtime"
+    },
+    {
+      "name": "url",
+      "version": "2.5.8",
+      "license": "MIT OR Apache-2.0",
+      "license_files": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "license_files_count": 2,
+      "license_file_root_in_license_prep": "licenses/crates/url-2.5.8",
+      "scope": "runtime",
+      "also_used_by_host_build": false,
+      "evidence_status": "计划路径全文已检出",
+      "planned_notice_path": "MIT",
+      "required_full_text_ids": "MIT",
+      "detected_full_text_ids_heuristic": "Apache-2.0;MIT",
+      "archive_checksum": "ff67a8a4397373c3ef660812acab3268222035010ab8680ec4215f38ba3d0eed",
+      "license_files_in_crate_tarball": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "confidence": "verified_actual_cargo_tree",
+      "status": "activated_runtime"
+    },
+    {
+      "name": "utf8_iter",
+      "version": "1.0.4",
+      "license": "Apache-2.0 OR MIT",
+      "license_files": [
+        "COPYRIGHT",
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "license_files_count": 3,
+      "license_file_root_in_license_prep": "licenses/crates/utf8_iter-1.0.4",
+      "scope": "runtime",
+      "also_used_by_host_build": false,
+      "evidence_status": "计划路径全文已检出",
+      "planned_notice_path": "MIT",
+      "required_full_text_ids": "MIT",
+      "detected_full_text_ids_heuristic": "Apache-2.0;MIT",
+      "archive_checksum": "b6c140620e7ffbb22c2dee59cafe6084a59b5ffc27a8859a5f0d494b5d52b6be",
+      "license_files_in_crate_tarball": [
+        "COPYRIGHT",
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "confidence": "verified_actual_cargo_tree",
+      "status": "activated_runtime"
+    },
+    {
+      "name": "utf8parse",
+      "version": "0.2.2",
+      "license": "Apache-2.0 OR MIT",
+      "license_files": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "license_files_count": 2,
+      "license_file_root_in_license_prep": "licenses/crates/utf8parse-0.2.2",
+      "scope": "runtime",
+      "also_used_by_host_build": false,
+      "evidence_status": "计划路径全文已检出",
+      "planned_notice_path": "MIT",
+      "required_full_text_ids": "MIT",
+      "detected_full_text_ids_heuristic": "Apache-2.0;MIT",
+      "archive_checksum": "06abde3611657adf66d383f00b093d7faecc7fa57071cce2578660c9f1010821",
+      "license_files_in_crate_tarball": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "confidence": "verified_actual_cargo_tree",
+      "status": "activated_runtime"
+    },
+    {
+      "name": "want",
+      "version": "0.3.1",
+      "license": "MIT",
+      "license_files": [
+        "LICENSE"
+      ],
+      "license_files_count": 1,
+      "license_file_root_in_license_prep": "licenses/crates/want-0.3.1",
+      "scope": "runtime",
+      "also_used_by_host_build": false,
+      "evidence_status": "计划路径全文已检出",
+      "planned_notice_path": "MIT",
+      "required_full_text_ids": "MIT",
+      "detected_full_text_ids_heuristic": "MIT",
+      "archive_checksum": "bfa7760aed19e106de2c7c0b581b509f2f25d3dacaf737cb82ac61bc6d760b0e",
+      "license_files_in_crate_tarball": [
+        "LICENSE"
+      ],
+      "confidence": "verified_actual_cargo_tree",
+      "status": "activated_runtime"
+    },
+    {
+      "name": "widestring",
+      "version": "1.2.1",
+      "license": "MIT OR Apache-2.0",
+      "license_files": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "license_files_count": 2,
+      "license_file_root_in_license_prep": "licenses/crates/widestring-1.2.1",
+      "scope": "runtime",
+      "also_used_by_host_build": false,
+      "evidence_status": "计划路径全文已检出",
+      "planned_notice_path": "MIT",
+      "required_full_text_ids": "MIT",
+      "detected_full_text_ids_heuristic": "Apache-2.0;MIT",
+      "archive_checksum": "72069c3113ab32ab29e5584db3c6ec55d416895e60715417b5b883a357c3e471",
+      "license_files_in_crate_tarball": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "confidence": "verified_actual_cargo_tree",
+      "status": "activated_runtime"
+    },
+    {
+      "name": "windows-link",
+      "version": "0.2.1",
+      "license": "MIT OR Apache-2.0",
+      "license_files": [
+        "license-apache-2.0",
+        "license-mit"
+      ],
+      "license_files_count": 2,
+      "license_file_root_in_license_prep": "licenses/crates/windows-link-0.2.1",
+      "scope": "runtime",
+      "also_used_by_host_build": false,
+      "evidence_status": "计划路径全文已检出",
+      "planned_notice_path": "MIT",
+      "required_full_text_ids": "MIT",
+      "detected_full_text_ids_heuristic": "Apache-2.0;MIT",
+      "archive_checksum": "f0805222e57f7521d6a62e36fa9163bc891acd422f971defe97d64e70d0a4fe5",
+      "license_files_in_crate_tarball": [
+        "license-apache-2.0",
+        "license-mit"
+      ],
+      "confidence": "verified_actual_cargo_tree",
+      "status": "activated_runtime"
+    },
+    {
+      "name": "windows-registry",
+      "version": "0.6.1",
+      "license": "MIT OR Apache-2.0",
+      "license_files": [
+        "license-apache-2.0",
+        "license-mit"
+      ],
+      "license_files_count": 2,
+      "license_file_root_in_license_prep": "licenses/crates/windows-registry-0.6.1",
+      "scope": "runtime",
+      "also_used_by_host_build": false,
+      "evidence_status": "计划路径全文已检出",
+      "planned_notice_path": "MIT",
+      "required_full_text_ids": "MIT",
+      "detected_full_text_ids_heuristic": "Apache-2.0;MIT",
+      "archive_checksum": "02752bf7fbdcce7f2a27a742f798510f3e5ad88dbe84871e5168e2120c3d5720",
+      "license_files_in_crate_tarball": [
+        "license-apache-2.0",
+        "license-mit"
+      ],
+      "confidence": "verified_actual_cargo_tree",
+      "status": "activated_runtime"
+    },
+    {
+      "name": "windows-result",
+      "version": "0.4.1",
+      "license": "MIT OR Apache-2.0",
+      "license_files": [
+        "license-apache-2.0",
+        "license-mit"
+      ],
+      "license_files_count": 2,
+      "license_file_root_in_license_prep": "licenses/crates/windows-result-0.4.1",
+      "scope": "runtime",
+      "also_used_by_host_build": false,
+      "evidence_status": "计划路径全文已检出",
+      "planned_notice_path": "MIT",
+      "required_full_text_ids": "MIT",
+      "detected_full_text_ids_heuristic": "Apache-2.0;MIT",
+      "archive_checksum": "7781fa89eaf60850ac3d2da7af8e5242a5ea78d1a11c49bf2910bb5a73853eb5",
+      "license_files_in_crate_tarball": [
+        "license-apache-2.0",
+        "license-mit"
+      ],
+      "confidence": "verified_actual_cargo_tree",
+      "status": "activated_runtime"
+    },
+    {
+      "name": "windows-strings",
+      "version": "0.5.1",
+      "license": "MIT OR Apache-2.0",
+      "license_files": [
+        "license-apache-2.0",
+        "license-mit"
+      ],
+      "license_files_count": 2,
+      "license_file_root_in_license_prep": "licenses/crates/windows-strings-0.5.1",
+      "scope": "runtime",
+      "also_used_by_host_build": false,
+      "evidence_status": "计划路径全文已检出",
+      "planned_notice_path": "MIT",
+      "required_full_text_ids": "MIT",
+      "detected_full_text_ids_heuristic": "Apache-2.0;MIT",
+      "archive_checksum": "7837d08f69c77cf6b07689544538e017c1bfcf57e34b4c0ff58e6c2cd3b37091",
+      "license_files_in_crate_tarball": [
+        "license-apache-2.0",
+        "license-mit"
+      ],
+      "confidence": "verified_actual_cargo_tree",
+      "status": "activated_runtime"
+    },
+    {
+      "name": "windows-sys",
+      "version": "0.61.2",
+      "license": "MIT OR Apache-2.0",
+      "license_files": [
+        "license-apache-2.0",
+        "license-mit"
+      ],
+      "license_files_count": 2,
+      "license_file_root_in_license_prep": "licenses/crates/windows-sys-0.61.2",
+      "scope": "runtime",
+      "also_used_by_host_build": false,
+      "evidence_status": "计划路径全文已检出",
+      "planned_notice_path": "MIT",
+      "required_full_text_ids": "MIT",
+      "detected_full_text_ids_heuristic": "Apache-2.0;MIT",
+      "archive_checksum": "ae137229bcbd6cdf0f7b80a31df61766145077ddf49416a728b02cb3921ff3fc",
+      "license_files_in_crate_tarball": [
+        "license-apache-2.0",
+        "license-mit"
+      ],
+      "confidence": "verified_actual_cargo_tree",
+      "status": "activated_runtime"
+    },
+    {
+      "name": "winreg",
+      "version": "0.56.0",
+      "license": "MIT",
+      "license_files": [
+        "LICENSE"
+      ],
+      "license_files_count": 1,
+      "license_file_root_in_license_prep": "licenses/crates/winreg-0.56.0",
+      "scope": "runtime",
+      "also_used_by_host_build": false,
+      "evidence_status": "计划路径全文已检出",
+      "planned_notice_path": "MIT",
+      "required_full_text_ids": "MIT",
+      "detected_full_text_ids_heuristic": "MIT",
+      "archive_checksum": "7d6f32a0ff4a9f6f01231eb2059cc85479330739333e0e58cadf03b6af2cca10",
+      "license_files_in_crate_tarball": [
+        "LICENSE"
+      ],
+      "confidence": "verified_actual_cargo_tree",
+      "status": "activated_runtime"
+    },
+    {
+      "name": "writeable",
+      "version": "0.6.3",
+      "license": "Unicode-3.0",
+      "license_files": [
+        "LICENSE"
+      ],
+      "license_files_count": 1,
+      "license_file_root_in_license_prep": "licenses/crates/writeable-0.6.3",
+      "scope": "runtime",
+      "also_used_by_host_build": false,
+      "evidence_status": "计划路径全文已检出",
+      "planned_notice_path": "Unicode-3.0",
+      "required_full_text_ids": "Unicode-3.0",
+      "detected_full_text_ids_heuristic": "Unicode-3.0",
+      "archive_checksum": "1ffae5123b2d3fc086436f8834ae3ab053a283cfac8fe0a0b8eaae044768a4c4",
+      "license_files_in_crate_tarball": [
+        "LICENSE"
+      ],
+      "confidence": "verified_actual_cargo_tree",
+      "status": "activated_runtime"
+    },
+    {
+      "name": "yoke",
+      "version": "0.8.2",
+      "license": "Unicode-3.0",
+      "license_files": [
+        "LICENSE"
+      ],
+      "license_files_count": 1,
+      "license_file_root_in_license_prep": "licenses/crates/yoke-0.8.2",
+      "scope": "runtime",
+      "also_used_by_host_build": false,
+      "evidence_status": "计划路径全文已检出",
+      "planned_notice_path": "Unicode-3.0",
+      "required_full_text_ids": "Unicode-3.0",
+      "detected_full_text_ids_heuristic": "Unicode-3.0",
+      "archive_checksum": "abe8c5fda708d9ca3df187cae8bfb9ceda00dd96231bed36e445a1a48e66f9ca",
+      "license_files_in_crate_tarball": [
+        "LICENSE"
+      ],
+      "confidence": "verified_actual_cargo_tree",
+      "status": "activated_runtime"
+    },
+    {
+      "name": "zerofrom",
+      "version": "0.1.8",
+      "license": "Unicode-3.0",
+      "license_files": [
+        "LICENSE"
+      ],
+      "license_files_count": 1,
+      "license_file_root_in_license_prep": "licenses/crates/zerofrom-0.1.8",
+      "scope": "runtime",
+      "also_used_by_host_build": false,
+      "evidence_status": "计划路径全文已检出",
+      "planned_notice_path": "Unicode-3.0",
+      "required_full_text_ids": "Unicode-3.0",
+      "detected_full_text_ids_heuristic": "Unicode-3.0",
+      "archive_checksum": "0ec05a11813ea801ff6d75110ad09cd0824ddba17dfe17128ea0d5f68e6c5272",
+      "license_files_in_crate_tarball": [
+        "LICENSE"
+      ],
+      "confidence": "verified_actual_cargo_tree",
+      "status": "activated_runtime"
+    },
+    {
+      "name": "zeroize",
+      "version": "1.8.2",
+      "license": "Apache-2.0 OR MIT",
+      "license_files": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "license_files_count": 2,
+      "license_file_root_in_license_prep": "licenses/crates/zeroize-1.8.2",
+      "scope": "runtime",
+      "also_used_by_host_build": false,
+      "evidence_status": "计划路径全文已检出",
+      "planned_notice_path": "MIT",
+      "required_full_text_ids": "MIT",
+      "detected_full_text_ids_heuristic": "Apache-2.0;MIT",
+      "archive_checksum": "b97154e67e32c85465826e8bcc1c59429aaaf107c1e4a9e53c8d8ccd5eff88d0",
+      "license_files_in_crate_tarball": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "confidence": "verified_actual_cargo_tree",
+      "status": "activated_runtime"
+    },
+    {
+      "name": "zerotrie",
+      "version": "0.2.4",
+      "license": "Unicode-3.0",
+      "license_files": [
+        "LICENSE"
+      ],
+      "license_files_count": 1,
+      "license_file_root_in_license_prep": "licenses/crates/zerotrie-0.2.4",
+      "scope": "runtime",
+      "also_used_by_host_build": false,
+      "evidence_status": "计划路径全文已检出",
+      "planned_notice_path": "Unicode-3.0",
+      "required_full_text_ids": "Unicode-3.0",
+      "detected_full_text_ids_heuristic": "Unicode-3.0",
+      "archive_checksum": "0f9152d31db0792fa83f70fb2f83148effb5c1f5b8c7686c3459e361d9bc20bf",
+      "license_files_in_crate_tarball": [
+        "LICENSE"
+      ],
+      "confidence": "verified_actual_cargo_tree",
+      "status": "activated_runtime"
+    },
+    {
+      "name": "zerovec",
+      "version": "0.11.6",
+      "license": "Unicode-3.0",
+      "license_files": [
+        "LICENSE"
+      ],
+      "license_files_count": 1,
+      "license_file_root_in_license_prep": "licenses/crates/zerovec-0.11.6",
+      "scope": "runtime",
+      "also_used_by_host_build": false,
+      "evidence_status": "计划路径全文已检出",
+      "planned_notice_path": "Unicode-3.0",
+      "required_full_text_ids": "Unicode-3.0",
+      "detected_full_text_ids_heuristic": "Unicode-3.0",
+      "archive_checksum": "90f911cbc359ab6af17377d242225f4d75119aec87ea711a880987b18cd7b239",
+      "license_files_in_crate_tarball": [
+        "LICENSE"
+      ],
+      "confidence": "verified_actual_cargo_tree",
+      "status": "activated_runtime"
+    },
+    {
+      "name": "zmij",
+      "version": "1.0.21",
+      "license": "MIT",
+      "license_files": [
+        "LICENSE-MIT"
+      ],
+      "license_files_count": 1,
+      "license_file_root_in_license_prep": "licenses/crates/zmij-1.0.21",
+      "scope": "runtime",
+      "also_used_by_host_build": false,
+      "evidence_status": "计划路径全文已检出",
+      "planned_notice_path": "MIT",
+      "required_full_text_ids": "MIT",
+      "detected_full_text_ids_heuristic": "MIT",
+      "archive_checksum": "b8848ee67ecc8aedbaf3e4122217aff892639231befc6a1b58d29fff4c2cabaa",
+      "license_files_in_crate_tarball": [
+        "LICENSE-MIT"
+      ],
+      "confidence": "verified_actual_cargo_tree",
+      "status": "activated_runtime"
+    }
+  ]
+}

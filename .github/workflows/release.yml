@@ -1,0 +1,86 @@
+name: Release
+
+# Publishing is an explicit owner action: pushing a v* tag is public.
+# See RELEASE.md for the manual review/sign-off gates before pushing a tag.
+on:
+  push:
+    tags:
+      - "v*"
+
+permissions:
+  contents: write
+  id-token: write
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "24"
+          registry-url: "https://registry.npmjs.org"
+          cache: npm
+
+      - name: Install test-only dependencies
+        run: npm ci --ignore-scripts
+
+      - name: Check tag matches package version
+        shell: bash
+        run: |
+          tag_version="${GITHUB_REF_NAME#v}"
+          pkg_version="$(node -p "require('./package.json').version")"
+          if [ "$tag_version" != "$pkg_version" ]; then
+            echo "tag $GITHUB_REF_NAME does not match package.json version $pkg_version" >&2
+            exit 1
+          fi
+
+      - name: Tests and package verification
+        run: npm run release:check
+
+      - name: Build release tarball, source archive, checksums and RELEASE.json
+        run: npm run release:assets
+
+      - name: Check whether this version is already on npm
+        id: published
+        shell: bash
+        run: |
+          version="${GITHUB_REF_NAME#v}"
+          if npm view "dsh-steam-achievement-studio@${version}" version >/dev/null 2>&1; then
+            echo "exists=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "exists=false" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Publish the verified tarball to npm (requires npm trusted publisher or NPM_TOKEN secret)
+        if: steps.published.outputs.exists == 'false'
+        shell: bash
+        run: |
+          version="${GITHUB_REF_NAME#v}"
+          npm publish "./dist-release/dsh-steam-achievement-studio-${version}.tgz" --provenance --access public
+        env:
+          NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}
+
+      - name: Create or update GitHub Release with all assets
+        shell: bash
+        run: |
+          version="${GITHUB_REF_NAME#v}"
+          assets=(
+            "dist-release/dsh-steam-achievement-studio-${version}.tgz"
+            "dist-release/dsh-steam-achievement-studio-${version}-source.tar.gz"
+            "dist-release/SamRewritten-v1.6.9-source.tar.gz"
+            "dist-release/SHA256SUMS.txt"
+            "dist-release/RELEASE.json"
+          )
+          if gh release view "$GITHUB_REF_NAME" >/dev/null 2>&1; then
+            echo "Release $GITHUB_REF_NAME already exists; keeping its existing assets. If assets are missing, upload the reviewed local dist-release assets as documented in RELEASE.md."
+          else
+            gh release create "$GITHUB_REF_NAME" "${assets[@]}" \
+              --title "dsh-steam-achievement-studio ${version}" \
+              --notes-file release-notes.md
+          fi
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}

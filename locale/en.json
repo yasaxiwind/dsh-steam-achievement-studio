@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Steam achievement studio",
+    "description": "Browse, filter and manually manage your Steam achievements in DSH. Unlock or relock selected achievements, or use danger-zone unlock-all/relock-all actions that require a typed phrase, a live-list review and explicit-ID batches. Includes automatic pre-write backups, read-back checks, backup export/import, local restore, operation history, time display and a risk notice. Served by a bundled local SamRewritten engine, with no agent tools or automatic actions. The page footer also provides an About & licenses dialog with the GPL-3.0-only notice, source access and third-party notices.",
+    "detail": "docs/DETAIL.md"
+  }
+}

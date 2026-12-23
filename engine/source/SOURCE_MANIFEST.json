@@ -1,0 +1,22 @@
+{
+  "name": "SamRewritten",
+  "version": "1.6.9",
+  "tag": "v1.6.9",
+  "upstream": "https://github.com/PaulCombal/SamRewritten",
+  "upstreamCommit": "79b02ed036588c0989bdae73799af1a5625e09f0",
+  "sourceAsset": "SamRewritten-v1.6.9-source.tar.gz",
+  "sourceUrl": "https://github.com/PaulCombal/SamRewritten/archive/refs/tags/v1.6.9.tar.gz",
+  "sourceArchiveTop": "SamRewritten-1.6.9/",
+  "sourceFileCount": 192,
+  "sourceBytes": 1828380,
+  "sourceSha256": "5a89462a0af0f98a54de35aab88210cf77f7d678b6bccc6d79dab5148c53ad15",
+  "license": "GPL-3.0-only",
+  "cargoLockSha256": "06570b60a5b0a2cf0221e82931d54978612b246fdee3bd485ac523dc79188488",
+  "cargoTomlSha256": "4e0ede4970a3537d39512621530e1b8d7bfd81281fca98fb98901a385e97be5a",
+  "licenseFileSha256": "31839a82d5d1c53a482888783692cba6ddab56739e7f109b8e27a14522ded3a5",
+  "modified": false,
+  "bundledBinary": "win32-x64/samrewritten-cli.exe",
+  "bundledBinarySha256": "fb25399bf26b03382f9c01ac8442cf2cc01d439a83616f39ae167fcac82f1348",
+  "binaryIsOfficialUpstreamRelease": true,
+  "note": "The official tag v1.6.9 source archive is bundled unmodified. The engine binary is the unmodified official upstream Windows release asset; it was not rebuilt by the release preparation. See BUILDING.md and THIRD_PARTY_LICENSES/README.md."
+}

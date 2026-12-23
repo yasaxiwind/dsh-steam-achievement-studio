@@ -1,0 +1,158 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="300" viewBox="0 0 640 300" role="img" aria-label="Steam achievement studio: a wall of illustrated game posters beside an achievement list with progress bars and unlocked medals">
+  <defs>
+    <linearGradient id="sasBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#172039"/>
+      <stop offset="0.55" stop-color="#11182c"/>
+      <stop offset="1" stop-color="#0c1122"/>
+    </linearGradient>
+    <linearGradient id="sasCardA" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#22c3b5"/>
+      <stop offset="1" stop-color="#145c76"/>
+    </linearGradient>
+    <linearGradient id="sasCardB" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#9f7aea"/>
+      <stop offset="1" stop-color="#5b2d86"/>
+    </linearGradient>
+    <linearGradient id="sasCardC" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f6b85c"/>
+      <stop offset="1" stop-color="#a64f2e"/>
+    </linearGradient>
+    <linearGradient id="sasCardD" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#5aa7ff"/>
+      <stop offset="1" stop-color="#26468d"/>
+    </linearGradient>
+    <linearGradient id="sasCardE" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ef6f9a"/>
+      <stop offset="1" stop-color="#7b2d5c"/>
+    </linearGradient>
+    <linearGradient id="sasGold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffe39a"/>
+      <stop offset="1" stop-color="#e6a93c"/>
+    </linearGradient>
+    <clipPath id="sasPosterClipA"><rect x="48" y="50" width="88" height="132" rx="9"/></clipPath>
+    <clipPath id="sasPosterClipB"><rect x="148" y="50" width="88" height="132" rx="9"/></clipPath>
+    <clipPath id="sasPosterClipC"><rect x="248" y="50" width="88" height="132" rx="9"/></clipPath>
+    <clipPath id="sasPosterClipD"><rect x="98" y="192" width="66" height="44" rx="8"/></clipPath>
+    <clipPath id="sasPosterClipE"><rect x="48" y="192" width="42" height="44" rx="8"/></clipPath>
+  </defs>
+
+  <!-- Main window: self-contained mid/dark illustration so it stays legible in light and dark themes. -->
+  <rect x="32" y="20" width="576" height="260" rx="18" fill="url(#sasBg)"/>
+  <rect x="32.75" y="20.75" width="574.5" height="258.5" rx="17.25" fill="none" stroke="#3d4a6e" stroke-width="1.5"/>
+
+  <!-- Header strip and view controls (text-free glyphs). -->
+  <rect x="48" y="35" width="138" height="8" rx="4" fill="#c9d4ee"/>
+  <rect x="48" y="49" width="92" height="5" rx="2.5" fill="#7e8db2"/>
+  <circle cx="480" cy="42" r="8" fill="#253253"/>
+  <rect x="466" y="38" width="13" height="3" rx="1.5" fill="#8fa3cf"/>
+  <rect x="466" y="43.5" width="22" height="3" rx="1.5" fill="#8fa3cf"/>
+  <rect x="502" y="34" width="38" height="16" rx="8" fill="#243253"/>
+  <circle cx="513" cy="42" r="4" fill="#b79cff"/>
+  <rect x="521" y="39.5" width="13" height="5" rx="2.5" fill="#8fa3cf"/>
+  <circle cx="556" cy="42" r="9" fill="url(#sasGold)"/>
+  <path d="M552.5 42l2.5 2.6 4.6-5.1" fill="none" stroke="#3a2509" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="580" cy="42" r="9" fill="#253253"/>
+  <circle cx="580" cy="39" r="2.2" fill="#8fa3cf"/>
+  <path d="M575.8 45.2c.7-2.6 2.2-3.9 4.2-3.9s3.5 1.3 4.2 3.9" fill="none" stroke="#8fa3cf" stroke-width="2" stroke-linecap="round"/>
+
+  <!-- Gallery: three featured 2:3 posters. -->
+  <g>
+    <rect x="48" y="66" width="88" height="120" rx="9" fill="#162440"/>
+    <rect x="48" y="50" width="88" height="132" rx="9" fill="url(#sasCardA)"/>
+    <g clip-path="url(#sasPosterClipA)">
+      <circle cx="92" cy="108" r="35" fill="#0b3a50" opacity="0.55"/>
+      <path d="M92 75l8 18 19 2-14 13 4 20-17-10-18 10 4-20-14-13 19-2z" fill="#d8fff7"/>
+      <path d="M62 162c9-20 21-29 30-29s21 9 30 29z" fill="#0d3349" opacity="0.8"/>
+      <rect x="64" y="160" width="56" height="5" rx="2.5" fill="#c5fff4"/>
+      <rect x="64" y="169" width="34" height="4" rx="2" fill="#6fd5c9"/>
+    </g>
+    <rect x="48.75" y="50.75" width="86.5" height="130.5" rx="8.25" fill="none" stroke="#ffffff" stroke-opacity="0.25"/>
+    <rect x="148" y="50" width="88" height="132" rx="9" fill="url(#sasCardB)"/>
+    <g clip-path="url(#sasPosterClipB)">
+      <circle cx="192" cy="105" r="37" fill="#32185c" opacity="0.5"/>
+      <circle cx="192" cy="101" r="17" fill="none" stroke="#f0e4ff" stroke-width="4"/>
+      <path d="M192 76v10M192 116v10M167 101h10M207 101h10" stroke="#f0e4ff" stroke-width="4" stroke-linecap="round"/>
+      <circle cx="192" cy="101" r="6" fill="#ffd98a"/>
+      <path d="M162 168c8-17 18-24 30-24s22 7 30 24z" fill="#2e1558" opacity="0.85"/>
+      <rect x="164" y="166" width="56" height="5" rx="2.5" fill="#efe2ff"/>
+      <rect x="164" y="175" width="28" height="4" rx="2" fill="#c4a7ef"/>
+    </g>
+    <rect x="148.75" y="50.75" width="86.5" height="130.5" rx="8.25" fill="none" stroke="#ffffff" stroke-opacity="0.25"/>
+    <rect x="248" y="50" width="88" height="132" rx="9" fill="url(#sasCardC)"/>
+    <g clip-path="url(#sasPosterClipC)">
+      <circle cx="292" cy="105" r="36" fill="#6c2f1c" opacity="0.45"/>
+      <path d="M264 99l28-22 28 22v27a4 4 0 0 1-4 4h-48a4 4 0 0 1-4-4z" fill="none" stroke="#fff1d2" stroke-width="4" stroke-linejoin="round"/>
+      <path d="M284 130v-19h16v19" fill="none" stroke="#fff1d2" stroke-width="4" stroke-linejoin="round"/>
+      <path d="M269 131h46" stroke="#8c3f23" stroke-width="3" stroke-linecap="round" opacity="0.8"/>
+      <rect x="264" y="159" width="56" height="5" rx="2.5" fill="#fff0d4"/>
+      <rect x="264" y="168" width="38" height="4" rx="2" fill="#f6c98f"/>
+    </g>
+    <rect x="248.75" y="50.75" width="86.5" height="130.5" rx="8.25" fill="none" stroke="#ffffff" stroke-opacity="0.25"/>
+  </g>
+
+  <!-- Lower poster strip + library rail. -->
+  <g>
+    <rect x="48" y="192" width="42" height="44" rx="8" fill="url(#sasCardE)"/>
+    <g clip-path="url(#sasPosterClipE)">
+      <path d="M69 201l3.8 8 8.7 1-6.4 6 1.8 9-7.9-4.6-7.9 4.6 1.8-9-6.4-6 8.7-1z" fill="#ffe0ed"/>
+    </g>
+    <rect x="98" y="192" width="66" height="44" rx="8" fill="url(#sasCardD)"/>
+    <g clip-path="url(#sasPosterClipD)">
+      <path d="M109 209h8v8h-8zM131 204l9 7-9 7zM144 209h8v8h-8z" fill="#e6f2ff" opacity="0.95"/>
+      <rect x="108" y="223" width="44" height="4" rx="2" fill="#d5e8ff"/>
+    </g>
+    <rect x="176" y="197" width="68" height="6" rx="3" fill="#aebbdc"/>
+    <rect x="176" y="210" width="45" height="5" rx="2.5" fill="#5f6f96"/>
+    <rect x="176" y="224" width="58" height="5" rx="2.5" fill="#384769"/>
+    <rect x="260" y="197" width="11" height="32" rx="4" fill="#25335a"/>
+    <rect x="265" y="203" width="1.5" height="12" rx="0.75" fill="#7d90bc"/>
+    <circle cx="298" cy="208" r="14" fill="#162441"/>
+    <path d="M298 199v11l7 4" fill="none" stroke="#8da4d6" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+
+  <!-- Detail panel: achievement rows, medals, progress and danger-zone shape. -->
+  <rect x="354" y="34" width="232" height="232" rx="14" fill="#0e162a" stroke="#2a3858"/>
+  <rect x="370" y="50" width="118" height="8" rx="4" fill="#dce6ff"/>
+  <rect x="370" y="65" width="74" height="5" rx="2.5" fill="#7f92bd"/>
+  <rect x="520" y="47" width="50" height="18" rx="9" fill="#223152"/>
+  <circle cx="532" cy="56" r="4" fill="#58d6c2"/>
+  <rect x="540" y="53.5" width="21" height="5" rx="2.5" fill="#91a7d6"/>
+
+  <!-- Achievement row 1: unlocked rare. -->
+  <rect x="370" y="84" width="200" height="46" rx="10" fill="#172542"/>
+  <circle cx="394" cy="107" r="15" fill="url(#sasGold)"/>
+  <path d="M394 96l3.4 7 7.6.9-5.6 5.3 1.5 7.8-6.9-3.9-6.9 3.9 1.5-7.8-5.6-5.3 7.6-.9z" fill="#4a300b"/>
+  <rect x="418" y="97" width="105" height="6" rx="3" fill="#e6eeff"/>
+  <rect x="418" y="109" width="70" height="4.5" rx="2.25" fill="#879bc8"/>
+  <rect x="520" y="95" width="38" height="14" rx="7" fill="#254b52"/>
+  <circle cx="530" cy="102" r="3" fill="#76e7d3"/>
+  <rect x="536" y="100" width="15" height="4" rx="2" fill="#b5f3e7"/>
+  <!-- Achievement row 2: in progress. -->
+  <rect x="370" y="138" width="200" height="46" rx="10" fill="#141f39"/>
+  <circle cx="394" cy="161" r="15" fill="#21345c"/>
+  <path d="M394 149l10 6v10c0 5-4.3 8.5-10 10.5-5.7-2-10-5.5-10-10.5v-10z" fill="none" stroke="#a9c5ff" stroke-width="2.6" stroke-linejoin="round"/>
+  <path d="M389.5 161l3.2 3.2 6-6" fill="none" stroke="#a9c5ff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="418" y="151" width="122" height="6" rx="3" fill="#dfe9ff"/>
+  <rect x="418" y="163" width="84" height="4.5" rx="2.25" fill="#7e92be"/>
+  <rect x="418" y="172" width="136" height="4" rx="2" fill="#28395f"/>
+  <rect x="418" y="172" width="96" height="4" rx="2" fill="#7fa7ff"/>
+  <!-- Achievement row 3: locked. -->
+  <rect x="370" y="192" width="200" height="46" rx="10" fill="#121c32"/>
+  <circle cx="394" cy="215" r="15" fill="#1b2a47"/>
+  <rect x="389" y="214" width="10" height="9" rx="2.5" fill="#7891c4"/>
+  <path d="M391 214v-3a3 3 0 0 1 6 0v3" fill="none" stroke="#7891c4" stroke-width="2.2"/>
+  <rect x="418" y="205" width="98" height="6" rx="3" fill="#aebbdc"/>
+  <rect x="418" y="217" width="66" height="4.5" rx="2.25" fill="#62769f"/>
+  <rect x="539" y="208" width="19" height="8" rx="4" fill="#2a3a60"/>
+
+  <!-- Detail footer: progress bar and guarded danger affordance. -->
+  <rect x="370" y="247" width="104" height="7" rx="3.5" fill="#26365b"/>
+  <rect x="370" y="247" width="67" height="7" rx="3.5" fill="#d9a94a"/>
+  <rect x="498" y="244" width="72" height="14" rx="7" fill="#3a1f2b" stroke="#7a394c" stroke-width="1"/>
+  <circle cx="510" cy="251" r="3.5" fill="#ff9daf"/>
+  <rect x="518" y="248.5" width="38" height="5" rx="2.5" fill="#f3b8c4"/>
+
+  <!-- Floating check-mark badge reinforces manual verified state. -->
+  <circle cx="556" cy="258" r="17" fill="#163c3f" stroke="#4bd6c1" stroke-width="2"/>
+  <path d="M548.5 258.2l5 5.1 9.2-10.3" fill="none" stroke="#a9fff2" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

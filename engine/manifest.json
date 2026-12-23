@@ -1,0 +1,14 @@
+{
+  "name": "SamRewritten CLI",
+  "version": "1.6.9",
+  "platform": "win32-x64",
+  "binary": "win32-x64/samrewritten-cli.exe",
+  "sha256": "fb25399bf26b03382f9c01ac8442cf2cc01d439a83616f39ae167fcac82f1348",
+  "upstream": "https://github.com/PaulCombal/SamRewritten",
+  "release": "https://github.com/PaulCombal/SamRewritten/releases/tag/v1.6.9",
+  "source": "https://github.com/PaulCombal/SamRewritten/tree/v1.6.9",
+  "releaseAsset": "SamRewritten-windows-x86_64.zip",
+  "releaseAssetSha256": "79be7473b673015b418c3b00bb8762053db5ffdd25db4df905dbe08be36aa854",
+  "modified": false,
+  "license": "GPL-3.0-only"
+}

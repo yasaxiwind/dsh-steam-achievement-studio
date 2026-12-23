@@ -1,0 +1,46 @@
+{
+  "binary": "dsh-steam-achievement-studio/engine/win32-x64/samrewritten-cli.exe",
+  "bytes": 7304704,
+  "sha256": "fb25399bf26b03382f9c01ac8442cf2cc01d439a83616f39ae167fcac82f1348",
+  "rustc_commit_hash_string": "20ddd01716a87c0fcf06ae4752d85a4abc15bcdf",
+  "occurrences_of_rustc_commit_hash": 201,
+  "commit_context_samples": [
+    {
+      "offset": 4962871,
+      "context": "...................................................................                /rustc/20ddd01716a87c0fcf06ae4752d85a4abc15bcdf/library/alloc\\src\\vec\\mod.rs............................p3.@..../rustc/20ddd01716a87c0fcf"
+    },
+    {
+      "offset": 4962983,
+      "context": "4752d85a4abc15bcdf/library/alloc\\src\\vec\\mod.rs............................p3.@..../rustc/20ddd01716a87c0fcf06ae4752d85a4abc15bcdf/library/alloc\\src\\io\\buffered\\bufwriter.rs./rustc/20ddd01716a87c0fcf06ae4752d85a4abc15bcd"
+    },
+    {
+      "offset": 4963074,
+      "context": "0ddd01716a87c0fcf06ae4752d85a4abc15bcdf/library/alloc\\src\\io\\buffered\\bufwriter.rs./rustc/20ddd01716a87c0fcf06ae4752d85a4abc15bcdf/library/alloc\\src\\wtf8\\mod.rs./rustc/20ddd01716a87c0fcf06ae4752d85a4abc15bcdf/library/cor"
+    },
+    {
+      "offset": 4963152,
+      "context": "r.rs./rustc/20ddd01716a87c0fcf06ae4752d85a4abc15bcdf/library/alloc\\src\\wtf8\\mod.rs./rustc/20ddd01716a87c0fcf06ae4752d85a4abc15bcdf/library/core\\src\\wtf8.rs.......I.K@....H.......&...\".../rustc/20ddd01716a87c0fcf06ae4752d"
+    },
+    {
+      "offset": 4963255,
+      "context": "c0fcf06ae4752d85a4abc15bcdf/library/core\\src\\wtf8.rs.......I.K@....H.......&...\".../rustc/20ddd01716a87c0fcf06ae4752d85a4abc15bcdf/library/alloc\\src\\raw_vec\\mod.rs./rustc/20ddd01716a87c0fcf06ae4752d85a4abc15bcdf/library/"
+    }
+  ],
+  "std_path_prefixes": [
+    "alloc",
+    "core",
+    "panic_unwind",
+    "std"
+  ],
+  "rustc_demangle_paths": [
+    "rustc-demangle-0.1.28\\src\\legacy.rs",
+    "rustc-demangle-0.1.28\\src\\lib.rs",
+    "rustc-demangle-0.1.28\\src\\v0.rs"
+  ],
+  "other_toolchain_version_strings": {
+    "rustc_1_95_0": 0,
+    "rustc_1_100_1": 0,
+    "compiler_builtins_paths": 0
+  },
+  "interpretation": "The embedded rustc commit hash is the official Rust release 1.100.1 commit (refs/tags/1.100.1^{}); /rustc/<hash>/library/{alloc,core,std,panic_unwind} paths and rustc-demangle-0.1.28 match Rust 1.100.1 Cargo.lock. The tag requires rust-version >= 1.95 but the official exe was evidently built with a newer toolchain (1.100.1)."
+}

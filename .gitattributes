@@ -1,0 +1,19 @@
+# Normalize text files to LF so checksums, licenses and scripts are stable on every platform.
+* text=auto eol=lf
+
+# Binary release inputs and assets (never convert).
+*.exe binary
+*.tar.gz binary
+*.crate binary
+*.tgz binary
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.webp binary
+*.woff binary
+*.woff2 binary
+
+# These vendored/generated evidence files are kept byte-for-byte (some original
+# crates ship CRLF or no-extension license files). Never normalize their EOL.
+THIRD_PARTY_LICENSES/** -text -eol
+engine/source/** -text -eol

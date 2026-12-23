@@ -1,0 +1,71 @@
+﻿# Upstream git evidence for aws-lc-sys 0.41.0 (read-only remote queries / partial clone)
+# captured_at_utc=2026-12-23T14:03:27.0681676Z
+## git ls-remote --tags https://github.com/aws/aws-lc-rs.git (filtered to v0.41.0 / v1.17.0 / 220100...)
+3bc8e0d9b0fc9db61a0db4b3bde2201ceeeffeb5	refs/tags/aws-lc-sys/v0.41.0
+2201001603bde2dbe326ba47ad77c43a1b29c47c	refs/tags/aws-lc-sys/v0.41.0^{}
+80eac95fa2caf7418fe4dd582d7fad0aae0f9d70	refs/tags/v1.17.0
+2201001603bde2dbe326ba47ad77c43a1b29c47c	refs/tags/v1.17.0^{}
+## partial clone: git clone --filter=blob:none --no-checkout --depth=1 --branch aws-lc-sys/v0.41.0 https://github.com/aws/aws-lc-rs.git git-tmp
+HEAD=2201001603bde2dbe326ba47ad77c43a1b29c47c
+commit=2201001603bde2dbe326ba47ad77c43a1b29c47c
+author_date=2026-05-13T07:12:29-04:00
+commit_date=2026-05-13T07:12:29-04:00
+subject=Fix rustfmt (#1123)
+## git ls-tree HEAD aws-lc-sys/aws-lc
+160000 commit 44766fa7daa88e5afc7fc6de3311c48eeeb02f39	aws-lc-sys/aws-lc
+## git show HEAD:.gitmodules
+[submodule "aws-lc-sys/aws-lc"]
+	path = aws-lc-sys/aws-lc
+	url = https://github.com/aws/aws-lc.git
+	branch = main
+[submodule "aws-lc-fips-sys/aws-lc"]
+	path = aws-lc-fips-sys/aws-lc
+	url = https://github.com/aws/aws-lc.git
+	branch = fips-2024-09-27
+## git show HEAD:aws-lc-sys/Cargo.toml (package metadata head)
+[package]
+name = "aws-lc-sys"
+description = "AWS-LC is a general-purpose cryptographic library maintained by the AWS Cryptography team for AWS and their customers. It іs based on code from the Google BoringSSL project and the OpenSSL project."
+version = "0.41.0"
+links = "aws_lc_0_41_0"
+authors = ["AWS-LC"]
+edition = "2021"
+repository = "https://github.com/aws/aws-lc-rs"
+license = "ISC AND (Apache-2.0 OR ISC) AND Apache-2.0 AND MIT AND BSD-3-Clause AND (Apache-2.0 OR ISC OR MIT) AND (Apache-2.0 OR ISC OR MIT-0)"
+rust-version = "1.71.0"
+include = [
+    "LICENSE",
+    "/aws-lc/**/*.c",
+    "/aws-lc/**/*.cc",
+    "/aws-lc/**/*.pl",
+    "/aws-lc/**/*.h",
+    "/aws-lc/**/*.h.in",
+    "/aws-lc/**/*.pc.in",
+    "/aws-lc/**/*.i",
+    "/aws-lc/**/*.S",
+    "/aws-lc/**/*.asm",
+    "/aws-lc/**/CMakeLists.txt",
+    "/aws-lc/**/*.cmake",
+    "/aws-lc/**/*.errordata",
+    "/aws-lc/**/err_data_generate.go",
+    "/aws-lc/**/*.lds",
+    "/aws-lc/**/*.inc",
+    "!/aws-lc/bindings/**",
+    "!/aws-lc/docs/**",
+    "!/aws-lc/fuzz/**",
+    "!/aws-lc/generated-src/crypto_test_data.cc",
+    "!/aws-lc/tests/**",
+    "!/aws-lc/third_party/**",
+    "!/aws-lc/util/**",
+    "!/aws-lc/tool/**",
+    "!/aws-lc/tool-openssl/**",
+    "/aws-lc/tests/compiler_features_tests/**.c",
+    "/aws-lc/third_party/fiat/**/LICENSE",
+    "/aws-lc/third_party/fiat/**/*.h",
+    "/aws-lc/third_party/s2n-bignum/**/*.S",
+    "/aws-lc/third_party/s2n-bignum/**/*.h",
+    "/aws-lc/third_party/jitterentropy/**/*.c",
+    "/aws-lc/third_party/jitterentropy/**/*.h",
+    "/aws-lc/third_party/jitterentropy/CMakeLists.txt",
+    "!/aws-lc/third_party/jitterentropy/jitterentropy-library/tests/**",
+## note: --filter=blob:none --no-checkout means no upstream source files were checked out; git-tmp was deleted after capturing this evidence.

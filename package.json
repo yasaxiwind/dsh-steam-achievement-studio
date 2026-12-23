@@ -1,0 +1,95 @@
+{
+  "name": "dsh-steam-achievement-studio",
+  "version": "0.5.0",
+  "description": "Manual-only Steam achievement manager for DeepSeek Harness: gallery/list and filters, selected unlock/relock, guarded danger-zone bulk actions with live review and explicit-ID batches, automatic pre-write backups, read-back checks, export/import/restore and local history. Bundled SamRewritten engine; GPL-3.0-only; no agent tools or automatic writes.",
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "steam",
+    "achievements",
+    "steam-achievements",
+    "gaming"
+  ],
+  "license": "GPL-3.0-only",
+  "author": "yasaxiwind",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yasaxiwind/dsh-steam-achievement-studio.git"
+  },
+  "homepage": "https://github.com/yasaxiwind/dsh-steam-achievement-studio#readme",
+  "bugs": {
+    "url": "https://github.com/yasaxiwind/dsh-steam-achievement-studio/issues"
+  },
+  "type": "module",
+  "engines": {
+    "dsh": ">=0.3.0-rc.4 <0.4.0",
+    "node": ">=20.0.0"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "scripts": {
+    "test:syntax": "node --check index.js && node --check client.js && node --check engine-bridge.mjs && node --check manual-service.mjs && node --check store.mjs",
+    "test:backend": "node --test test/backend/*.test.mjs",
+    "test:ui": "node test/ui/dom-test.mjs && node test/ui/legal-dom-test.mjs && node test/ui/ssr-smoke.mjs",
+    "test": "npm run test:syntax && npm run test:backend && npm run test:ui",
+    "verify:package": "node scripts/verify-package.mjs",
+    "release:check": "npm run test && npm run verify:package && node scripts/build-market-index.mjs --check && node scripts/build-legal.mjs --check",
+    "prepack": "npm run test:syntax && npm run verify:package",
+    "market:build": "node scripts/build-market-index.mjs",
+    "legal:build": "node scripts/build-legal.mjs",
+    "release:assets": "node scripts/build-release-assets.mjs"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "engine-bridge.mjs",
+    "manual-service.mjs",
+    "store.mjs",
+    "engine/win32-x64/samrewritten-cli.exe",
+    "engine/manifest.json",
+    "engine/source",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "docs",
+    "legal",
+    "THIRD_PARTY_LICENSES",
+    "market",
+    "icon.svg",
+    "README.md",
+    "README.zh.md",
+    "BUILDING.md",
+    "CHANGELOG.md",
+    "SECURITY.md",
+    "RELEASE.md",
+    "VERIFICATION.md",
+    "LICENSE",
+    "NOTICE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-locale",
+        "@deepseek-ai/dsh-client-ui-layout",
+        "@deepseek-ai/dsh-client-ui-sidebar"
+      ]
+    }
+  },
+  "devDependencies": {
+    "jsdom": "31.3.0",
+    "react": "18.3.1",
+    "react-dom": "18.3.1"
+  }
+}

@@ -1,0 +1,44 @@
+[
+  {
+    "url": "https://raw.githubusercontent.com/rust-lang/rust/1.100.1/COPYRIGHT",
+    "saved_as": "COPYRIGHT",
+    "http_status": 200,
+    "bytes": 1571,
+    "sha256": "172020dbfd5b53a226dfde77616190a48dcff519b0bc0e6deb91a8450782c4af"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/rust-lang/rust/1.100.1/README.md",
+    "saved_as": "README.md",
+    "http_status": 200,
+    "bytes": 3304,
+    "sha256": "b3f6ef2fef88b98cb9ec013a5c86213095e53e40eb228679574e4d06517f33c8"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/rust-lang/rust/1.100.1/LICENSE-APACHE",
+    "saved_as": "LICENSE-APACHE",
+    "http_status": 200,
+    "bytes": 9723,
+    "sha256": "62c7a1e35f56406896d7aa7ca52d0cc0d272ac022b5d2796e7d6905db8a3636a"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/rust-lang/rust/1.100.1/LICENSE-MIT",
+    "saved_as": "LICENSE-MIT",
+    "http_status": 200,
+    "bytes": 1068,
+    "sha256": "b71bd43a069ca0641a9ecfe585ca7b3c53b5cc1608f8b68321168698e28b5ea1"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/rust-lang/rust/1.100.1/Cargo.lock",
+    "saved_as": "Cargo.lock",
+    "http_status": 200,
+    "bytes": 158167,
+    "sha256": "2d8c141daa104234798c6785558ed10ef936125133d7e14c52790f49e0f0c8fb"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/rust-lang/rust/1.100.1/src/version",
+    "saved_as": "src/version",
+    "http_status": 200,
+    "bytes": 8,
+    "sha256": "ee8d5625cb2fd65cfef88aeb7517aa1516ded98516c5cec616f7bb85b23e36ec"
+  }
+]

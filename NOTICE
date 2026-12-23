@@ -1,0 +1,82 @@
+Steam achievement studio (DSH plugin) 0.5.0
+Copyright (C) 2026 yasaxiwind and contributors
+
+This program is free software: you can redistribute it and/or modify it under
+the terms of the GNU General Public License as published by the Free Software
+Foundation, version 3 of the License only (GPL-3.0-only). See LICENSE for the
+full, unmodified license text.
+
+This program is distributed in the hope that it will be useful, but WITHOUT
+ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS
+FOR A PARTICULAR PURPOSE. See the GNU General Public License for more details.
+
+Corresponding Source
+--------------------
+This package includes the preferred editable Host/Client source of the plugin
+(index.js, client.js, engine-bridge.mjs, manual-service.mjs, store.mjs,
+cordis.patch.yml, locale/, docs/, legal and notice files) and the unmodified
+upstream source archive described below. Tests, release scripts, package
+metadata/lockfile and the complete release-tree snapshot are included in the
+public repository at tag v0.5.0 and in the GitHub Release source archive:
+  https://github.com/yasaxiwind/dsh-steam-achievement-studio/tree/v0.5.0
+Release assets and source archive:
+  https://github.com/yasaxiwind/dsh-steam-achievement-studio/releases/tag/v0.5.0
+
+The unmodified official upstream source archive for the bundled engine is
+included in this package at:
+  engine/source/SamRewritten-v1.6.9-source.tar.gz
+  SHA-256 5a89462a0af0f98a54de35aab88210cf77f7d678b6bccc6d79dab5148c53ad15
+with provenance in engine/source/SOURCE_MANIFEST.json. The GitHub Release also
+provides dsh-steam-achievement-studio-0.5.0-source.tar.gz (the release tree,
+the extracted official SamRewritten tag tree, the upstream source archive and,
+when built locally, the locked crate archives) alongside the upstream archive
+and the installable npm tarball. See BUILDING.md for the layout and upstream
+rebuild command.
+
+Bundled third-party software
+----------------------------
+This bundle includes an unmodified copy of the SamRewritten CLI executable:
+
+  SamRewritten v1.6.9
+  Copyright (C) 2026 PaulCombal and contributors
+  License: GPL-3.0-only
+  Upstream: https://github.com/PaulCombal/SamRewritten
+  Source:   https://github.com/PaulCombal/SamRewritten/tree/v1.6.9
+  Release:  https://github.com/PaulCombal/SamRewritten/releases/tag/v1.6.9
+  Commit:   79b02ed036588c0989bdae73799af1a5625e09f0
+  Asset:    SamRewritten-windows-x86_64.zip
+  Asset SHA-256: 79be7473b673015b418c3b00bb8762053db5ffdd25db4df905dbe08be36aa854
+
+The bundled executable is unmodified except that it is extracted verbatim from
+the official release archive above. Its SHA-256 is
+fb25399bf26b03382f9c01ac8442cf2cc01d439a83616f39ae167fcac82f1348.
+It was not rebuilt by this release preparation; the upstream tag source is
+provided for inspection, modification and rebuilding.
+
+The engine statically links Rust/C dependencies under their respective
+licenses (including MIT, Apache-2.0, ISC, BSD, Unicode-3.0 and others) and
+Rust standard-library code. THIRD_PARTY_LICENSES/ contains original license
+files for every activated Cargo crate (120 runtime crates and 23 host-only
+build crates, with three crates shared by both scopes), the Rust 1.100.1
+generated COPYRIGHT notices and standard-library notices plus rustc-demangle
+0.1.28 originals, additional upstream notices for aws-lc-sys embedded
+components, inventories and checksums. A real Cargo 1.95.0 dependency-tree
+check offline/locked for x86_64-pc-windows-msvc --no-default-features --features
+cli confirmed 143 active registry crates (120 runtime + 23 host-only) and 117
+locked-but-inactive crates. Four inactive Android/JNI-related locked crates
+have no license file in their published crates.io archives and are not linked
+into this executable; remaining review points (including compiler_builtins
+coverage and aws-lc prebuilt objects) are recorded in
+THIRD_PARTY_LICENSES/README.md. That documentation is engineering compliance
+material, not a legal opinion; review it before redistribution.
+
+Artwork and trademarks
+----------------------
+This package does not redistribute game cover art or achievement icons. When
+the user enables artwork, the page loads such images at runtime from Valve's
+official SteamStatic CDNs; those images remain the property of Valve and the
+respective game developers.
+
+This plugin is an unofficial integration. It is not affiliated with, not sponsored
+by, and not endorsed by Valve Corporation, Steam, or the SamRewritten project. Steam
+is a trademark of Valve Corporation; all other marks belong to their owners.

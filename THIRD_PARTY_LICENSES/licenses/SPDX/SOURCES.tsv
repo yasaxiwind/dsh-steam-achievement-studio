@@ -1,0 +1,10 @@
+spdx_id	url	http_status	bytes	sha256
+0BSD	https://spdx.org/licenses/0BSD.txt	200	663	570d1995f89099e006c07968e1148e0aad5e20fc797027f3947fbffeaeb5e408
+Apache-2.0	https://spdx.org/licenses/Apache-2.0.txt	200	10279	c274f80372d90c012937370f0e1f15087d22e308ef98b27cea5dc0d2d088366c
+BSD-2-Clause	https://spdx.org/licenses/BSD-2-Clause.txt	200	1444	ffcd6a8c421ee58d9f85b115ee0642805be3b497d2023565739622f044dc11e2
+BSD-3-Clause	https://spdx.org/licenses/BSD-3-Clause.txt	200	1693	0fe4dd6931c4c2fc418940de41074fa3c506cad24bfd891743ea7f2fcfe631ef
+CC0-1.0	https://spdx.org/licenses/CC0-1.0.txt	200	7007	e0456cbab4f7b5e7203e678faff37eadbdfef02e822db3b7a52a1dd9d3dc514a
+ISC	https://spdx.org/licenses/ISC.txt	200	822	f2ff9e66e9a9acdbffbcbf2ae4ff184d923325ce1a98d20ac64f3dd450263f3a
+MIT	https://spdx.org/licenses/MIT.txt	200	1077	c3b1b78bc8bd3ea13aa4bc9778442d16560270afa235006d816e5e88cef24db4
+Unlicense	https://spdx.org/licenses/Unlicense.txt	200	1211	0bdebfeda07d45dada625ae1317c6f833186e798b171d0db640bcf32e92a8240
+Zlib	https://spdx.org/licenses/Zlib.txt	200	842	e21f5c0f66a0103c75f120a8864ef885d2f5922862d8ce168709451a2964972b

@@ -1,0 +1,37 @@
+# Dependencies and test tooling
+node_modules/
+
+# Local build/release output (never commit tarballs or archives)
+dist/
+dist-release/
+*.tgz
+*.tar.gz
+!engine/source/*.tar.gz
+*.zip
+*.log
+coverage/
+browser-screenshots/
+scratch/
+*.bak
+
+# Local runtime data / secrets
+.env
+.env.*
+.npmrc
+*.pem
+*.key
+*.p12
+*.pfx
+datasets.json
+settings.json
+credentials.json
+*.sqlite
+*.db
+
+# Python / OS / editor
+__pycache__/
+*.py[cod]
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
