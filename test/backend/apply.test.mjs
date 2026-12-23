@@ -4,6 +4,7 @@
 import test from 'node:test'
 import assert from 'node:assert/strict'
 import { promises as fs } from 'node:fs'
+import { join } from 'node:path'
 import { EngineError } from '../../engine-bridge.mjs'
 import { APP, OTHER_APP, setup, expectStudioError, confirm } from './helpers.mjs'
 
@@ -55,7 +56,7 @@ test('apply unlock: preflight token -> pre-write backup -> explicit unlock -> re
   assert.equal(result.backup.appId, APP)
   assert.equal(result.backup.appName, 'Test Game')
   assert.match(result.backup.file, /^auto-pre-unlock-100-\d{8}T\d{9}Z-[0-9a-f]{8}\.json$/)
-  assert.equal(result.backup.path, `${dir}\\backups\\${result.backup.file}`)
+  assert.equal(result.backup.path, join(dir, 'backups', result.backup.file))
   const saved = await fs.readFile(result.backup.path)
   assert.deepEqual(saved, bridge.exportSnapshots[0].raw)
   assert.equal(result.backup.bytes, saved.length)
